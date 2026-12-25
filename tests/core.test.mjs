@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { allChecks, CATEGORIES } from '../scripts/checks/index.mjs';
 import * as store from '../assets/js/lib/store.js';
 import { analyze } from '../assets/js/lib/analyze.js';
@@ -102,4 +103,10 @@ test('reports escape input, group by status and make attribution optional', () =
 test('author details are consistent', () => {
   assert.equal(AUTHOR.linkedin, 'https://www.linkedin.com/in/dilipkumar06/');
   assert.equal(TOOLS.length, 3);
+});
+
+test('the enquiry form cannot be submitted before its script runs', () => {
+  const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+  assert.match(read('pages/enquiry.html'), /<button type="submit" disabled>/);
+  assert.match(read('assets/js/pages/enquiry.js'), /disabled = false/);
 });

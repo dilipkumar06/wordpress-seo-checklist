@@ -43,7 +43,16 @@ export async function readFile(input, max = 3_000_000) {
 // Loads a chosen file into the text box beside it.
 export const fileInto = (id) => $(`#${id}-file`).addEventListener('change', async (e) => { const t = await readFile(e.target); if (t != null) { $(`#${id}`).value = t; announce('File loaded.'); } });
 
-export const loadChecks = async () => (await fetch(new URL('../../data/checklist.json', import.meta.url))).json();
+// Lets the browser respond to the visitor between slices of long work.
+export const pause = () => (globalThis.scheduler?.yield ? scheduler.yield() : new Promise((done) => setTimeout(done)));
+
+// Buttons have nothing to act on until the page data is here, so they stay off while it loads.
+let pending = 0, held = [];
+export async function whileLoading(load) {
+  if (!pending++) { held = $$('main :is(button, select, input[type="file"]):not(:disabled)'); for (const n of held) n.disabled = true; }
+  try { return await load; } finally { if (!--pending) for (const n of held) n.disabled = false; }
+}
+export const loadChecks = () => whileLoading(fetch(new URL('../../data/checklist.json', import.meta.url)).then((r) => r.json()));
 
 let loaded;
 export function state() {

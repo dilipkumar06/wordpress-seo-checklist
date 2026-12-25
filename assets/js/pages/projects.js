@@ -32,11 +32,11 @@ function dashboard() {
 }
 
 form.addEventListener('submit', (e) => e.preventDefault());
-form.addEventListener('input', () => {
+form.addEventListener('input', (e) => {
   const p = current();
   for (const k of ['url', 'type', 'seo', 'cache']) p[k] = form.elements[k].value;
   p.name = form.elements.name.value.trim() || 'My website';
-  if (p.type === 'Online shop' && document.activeElement === form.elements.type) form.elements['flag-woo'].checked = true;
+  if (p.type === 'Online shop' && e.target.name === 'type') form.elements['flag-woo'].checked = true;
   for (const [k] of FLAGS) p.flags[k] = form.elements[`flag-${k}`].checked;
   p.off = categories.filter((c) => !form.elements[`cat-${c.id}`].checked).map((c) => c.id);
   persist(); projectOptions($('#project')); dashboard();

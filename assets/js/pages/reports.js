@@ -6,8 +6,8 @@ import { CREDIT } from '../lib/author.js';
 const { checks } = await loadChecks();
 const form = $('#report');
 projectOptions(form.elements.project);
-form.elements.brand.value = state().brand.name;
-form.elements.note.value = state().brand.note;
+form.elements.brand.value ||= state().brand.name;
+form.elements.note.value ||= state().brand.note;
 form.elements.credit.checked = state().brand.credit;
 
 function make() {
