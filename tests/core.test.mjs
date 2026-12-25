@@ -110,3 +110,9 @@ test('the enquiry form cannot be submitted before its script runs', () => {
   assert.match(read('pages/enquiry.html'), /<button type="submit" disabled>/);
   assert.match(read('assets/js/pages/enquiry.js'), /disabled = false/);
 });
+
+test('project settings cannot be edited before the saved ones load', () => {
+  const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+  assert.match(read('pages/projects.html'), /<fieldset id="fields" disabled>/);
+  assert.match(read('assets/js/pages/projects.js'), /#fields'\).disabled = false/);
+});

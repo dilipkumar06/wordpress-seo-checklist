@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Projects: the settings stay off until your saved ones have loaded, so a name typed early is no longer replaced.
+
 ## 1.0.1
 
 - Enquiry form: the button stays off until the page is ready. Before, pressing it on a slow connection could put the details you typed in the page address.

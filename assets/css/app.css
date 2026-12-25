@@ -109,3 +109,4 @@ progress { max-width:45vw; vertical-align:middle; }
 #list { min-height:100vh; }
 section .check { content-visibility:auto; contain-intrinsic-size:auto 110px; }
 main li { padding-block:1px; }
+#fields { display:contents; }

@@ -66,3 +66,4 @@ $('#import').addEventListener('change', async (e) => {
   } catch { announce('That file is not a project export from this toolkit.', true); }
 });
 fill();
+$('#fields').disabled = false; // Off until now: the saved settings would replace anything typed earlier.
