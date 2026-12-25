@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Technical SEO checklist for WordPress</title>
+<meta name="description" content="35 technical seo checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-technical.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Technical SEO checklist for WordPress">
+<meta property="og:description" content="35 technical seo checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-technical.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Technical SEO</h1><p>35 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=technical">Track these in the checklist</a></p>
+<section class="check" id="TEC-01"><h2>TEC-01: HTTPS on every page</h2>
+<p><span class="tag p-critical">Critical</span> Visitors and search engines expect a secure version of each URL.</p>
+<dl><dt>Implement</dt><dd>Install a certificate at the host and set both addresses in Settings, General to https.</dd><dt>Verify</dt><dd>Open several URLs with http and watch the address bar.</dd><dt>Expected result</dt><dd>Every URL loads over https with no certificate warning.</dd><dt>Common mistake</dt><dd>Changing only the Site Address and leaving WordPress Address on http.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/security/https/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-02"><h2>TEC-02: HTTP redirects to HTTPS with 301</h2>
+<p><span class="tag p-critical">Critical</span> Two protocols serving the same page splits signals.</p>
+<dl><dt>Implement</dt><dd>Add one server or host level redirect from http to https.</dd><dt>Verify</dt><dd>Request an http URL and read the response status.</dd><dt>Expected result</dt><dd>A single 301 to the https URL.</dd><dt>Common mistake</dt><dd>Redirecting every old URL to the home page.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-03"><h2>TEC-03: One preferred hostname</h2>
+<p><span class="tag p-high">High</span> www and non-www versions are separate addresses.</p>
+<dl><dt>Implement</dt><dd>Choose one and 301 the other to it.</dd><dt>Verify</dt><dd>Request both hostnames.</dd><dt>Expected result</dt><dd>One hostname answers 200 and the other redirects.</dd><dt>Common mistake</dt><dd>Redirecting in a plugin while the CDN does the opposite.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-04"><h2>TEC-04: No mixed content</h2>
+<p><span class="tag p-high">High</span> Insecure files on a secure page are blocked or flagged.</p>
+<dl><dt>Implement</dt><dd>Update old http links to images, scripts and styles.</dd><dt>Verify</dt><dd>Check the browser console on key templates.</dd><dt>Expected result</dt><dd>No mixed content warnings.</dd><dt>Common mistake</dt><dd>Fixing posts but forgetting theme options and widgets.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/why-https-matters" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-05"><h2>TEC-05: Self-referencing canonical on indexable pages</h2>
+<p><span class="tag p-high">High</span> A canonical states the preferred URL for a page.</p>
+<dl><dt>Implement</dt><dd>Let your SEO plugin output one canonical per page.</dd><dt>Verify</dt><dd>View source and search for rel=&quot;canonical&quot;.</dd><dt>Expected result</dt><dd>Exactly one absolute canonical that matches the page URL.</dd><dt>Common mistake</dt><dd>Two plugins or a theme printing a second canonical.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-06"><h2>TEC-06: Canonical targets return 200</h2>
+<p><span class="tag p-high">High</span> A canonical to a redirect or error is a conflicting signal.</p>
+<dl><dt>Implement</dt><dd>Update canonicals that point to moved or deleted pages.</dd><dt>Verify</dt><dd>Request each canonical URL.</dd><dt>Expected result</dt><dd>Status 200 and no redirect.</dd><dt>Common mistake</dt><dd>Keeping canonicals that point to a staging domain.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-07"><h2>TEC-07: Custom 404 returns status 404</h2>
+<p><span class="tag p-high">High</span> A missing page that answers 200 is treated as a soft 404.</p>
+<dl><dt>Implement</dt><dd>Keep the theme 404 template and do not redirect all errors home.</dd><dt>Verify</dt><dd>Request a made-up URL and read the status.</dd><dt>Expected result</dt><dd>404 status with helpful navigation.</dd><dt>Common mistake</dt><dd>Plugins that redirect every 404 to the home page.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-08"><h2>TEC-08: No redirect chains</h2>
+<p><span class="tag p-medium">Medium</span> Extra hops slow visitors and crawlers.</p>
+<dl><dt>Implement</dt><dd>Point old URLs straight to the final URL.</dd><dt>Verify</dt><dd>Trace redirects for old URLs.</dd><dt>Expected result</dt><dd>One hop from old to new.</dd><dt>Common mistake</dt><dd>Stacking a new redirect on top of an old one.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-09"><h2>TEC-09: No redirect loops</h2>
+<p><span class="tag p-critical">Critical</span> A loop makes the page unreachable.</p>
+<dl><dt>Implement</dt><dd>Review redirect rules in the server, CDN and plugins together.</dd><dt>Verify</dt><dd>Trace any URL that fails to load.</dd><dt>Expected result</dt><dd>Every redirect ends at a 200 page.</dd><dt>Common mistake</dt><dd>Conflicting https rules between CDN and server.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-10"><h2>TEC-10: Internal links use final URLs</h2>
+<p><span class="tag p-medium">Medium</span> Linking to redirected URLs wastes requests.</p>
+<dl><dt>Implement</dt><dd>Replace old URLs in menus, content and widgets.</dd><dt>Verify</dt><dd>Crawl the site and list internal 3xx links.</dd><dt>Expected result</dt><dd>Internal links return 200.</dd><dt>Common mistake</dt><dd>Relying on redirects after a permalink change.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-11"><h2>TEC-11: No broken internal links</h2>
+<p><span class="tag p-high">High</span> Dead links stop visitors and crawlers.</p>
+<dl><dt>Implement</dt><dd>Fix or remove links that return 404.</dd><dt>Verify</dt><dd>Crawl the site or use Search Console.</dd><dt>Expected result</dt><dd>No internal links to 404 pages.</dd><dt>Common mistake</dt><dd>Deleting a page without updating links to it.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-12"><h2>TEC-12: Links are real anchor elements</h2>
+<p><span class="tag p-medium">Medium</span> Google follows a elements with an href.</p>
+<dl><dt>Implement</dt><dd>Build navigation with links, not click handlers.</dd><dt>Verify</dt><dd>Inspect menu and pagination markup.</dd><dt>Expected result</dt><dd>Each destination is an a element with a URL.</dd><dt>Common mistake</dt><dd>Buttons that load content only on click.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-13"><h2>TEC-13: Readable permalink structure</h2>
+<p><span class="tag p-high">High</span> Clear URLs are easier to understand and share.</p>
+<dl><dt>Implement</dt><dd>Set a structure such as Post name in Settings, Permalinks. Plan redirects on an established site.</dd><dt>Verify</dt><dd>Open a few posts and read their URLs.</dd><dt>Expected result</dt><dd>Short words that describe the page.</dd><dt>Common mistake</dt><dd>Changing permalinks on a live site without redirects.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/customize-permalinks/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-14"><h2>TEC-14: No session or tracking parameters in internal links</h2>
+<p><span class="tag p-medium">Medium</span> Parameters create many copies of one page.</p>
+<dl><dt>Implement</dt><dd>Remove utm and session values from internal links.</dd><dt>Verify</dt><dd>Search the source for ?utm_ on internal links.</dd><dt>Expected result</dt><dd>Internal links are clean.</dd><dt>Common mistake</dt><dd>Tagging menu links to measure clicks.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/url-structure" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-15"><h2>TEC-15: Mobile page has the same content</h2>
+<p><span class="tag p-critical">Critical</span> Google indexes the mobile version.</p>
+<dl><dt>Implement</dt><dd>Use a responsive theme and avoid hiding main content on phones.</dd><dt>Verify</dt><dd>Compare the mobile and desktop page.</dd><dt>Expected result</dt><dd>Same main content, links and structured data.</dd><dt>Common mistake</dt><dd>A separate mobile menu that drops important links.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-16"><h2>TEC-16: Viewport meta tag present</h2>
+<p><span class="tag p-high">High</span> Without it phones render a desktop layout.</p>
+<dl><dt>Implement</dt><dd>Use a theme that sets width=device-width.</dd><dt>Verify</dt><dd>View source in the head.</dd><dt>Expected result</dt><dd>One viewport meta tag.</dd><dt>Common mistake</dt><dd>Disabling zoom with maximum-scale=1.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/mobile/mobile-sites-mobile-first-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-17"><h2>TEC-17: Main content available without interaction</h2>
+<p><span class="tag p-high">High</span> Content that needs a click to load may not be indexed.</p>
+<dl><dt>Implement</dt><dd>Render main text in the HTML or load it without user input.</dd><dt>Verify</dt><dd>Use URL Inspection and read the rendered HTML.</dd><dt>Expected result</dt><dd>Main text appears in the rendered HTML.</dd><dt>Common mistake</dt><dd>Loading tab content only after a click.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-18"><h2>TEC-18: CSS and JavaScript are not blocked</h2>
+<p><span class="tag p-high">High</span> Google needs resources to render the page.</p>
+<dl><dt>Implement</dt><dd>Remove Disallow rules that block theme or plugin assets.</dd><dt>Verify</dt><dd>Test asset URLs against robots.txt.</dd><dt>Expected result</dt><dd>Assets needed for layout are allowed.</dd><dt>Common mistake</dt><dd>Disallowing all of /wp-content/.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-19"><h2>TEC-19: Server responds without 5xx errors</h2>
+<p><span class="tag p-critical">Critical</span> Repeated server errors slow crawling and drop pages.</p>
+<dl><dt>Implement</dt><dd>Check host logs and fix failing plugins or resource limits.</dd><dt>Verify</dt><dd>Review Crawl stats in Search Console.</dd><dt>Expected result</dt><dd>No sustained 5xx responses.</dd><dt>Common mistake</dt><dd>Ignoring errors that only appear under load.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-20"><h2>TEC-20: PHP version is supported</h2>
+<p><span class="tag p-high">High</span> Old PHP is slower and unpatched.</p>
+<dl><dt>Implement</dt><dd>Upgrade on staging first, then live.</dd><dt>Verify</dt><dd>Tools, Site Health, Info.</dd><dt>Expected result</dt><dd>A PHP version that still gets security updates.</dd><dt>Common mistake</dt><dd>Upgrading live without testing plugins.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/site-health-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-21"><h2>TEC-21: Site Health shows no critical issues</h2>
+<p><span class="tag p-medium">Medium</span> Site Health flags common configuration faults.</p>
+<dl><dt>Implement</dt><dd>Work through the critical items.</dd><dt>Verify</dt><dd>Tools, Site Health.</dd><dt>Expected result</dt><dd>No critical issues.</dd><dt>Common mistake</dt><dd>Treating every recommendation as an SEO problem.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/site-health-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-22"><h2>TEC-22: Debug output is off on the live site</h2>
+<p><span class="tag p-high">High</span> Printed notices break layout and expose paths.</p>
+<dl><dt>Implement</dt><dd>Keep WP_DEBUG_DISPLAY false in production.</dd><dt>Verify</dt><dd>Load key templates and check for notices.</dd><dt>Expected result</dt><dd>No PHP notices on screen.</dd><dt>Common mistake</dt><dd>Leaving debugging on after a fix.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/debug/debug-wordpress/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-23"><h2>TEC-23: Staging copy is protected</h2>
+<p><span class="tag p-critical">Critical</span> An indexed staging site duplicates the live one.</p>
+<dl><dt>Implement</dt><dd>Require a password on staging.</dd><dt>Verify</dt><dd>Open staging in a private window.</dd><dt>Expected result</dt><dd>A login prompt before any page.</dd><dt>Common mistake</dt><dd>Relying only on robots.txt for staging.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-24"><h2>TEC-24: Live site is not discouraged from indexing</h2>
+<p><span class="tag p-critical">Critical</span> One checkbox can remove the whole site from search.</p>
+<dl><dt>Implement</dt><dd>Untick Discourage search engines in Settings, Reading.</dd><dt>Verify</dt><dd>View source on the home page for noindex.</dd><dt>Expected result</dt><dd>No noindex on pages meant to rank.</dd><dt>Common mistake</dt><dd>Copying staging settings to live.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-reading-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-25"><h2>TEC-25: Breadcrumbs reflect the hierarchy</h2>
+<p><span class="tag p-medium">Medium</span> Breadcrumbs help visitors and add internal links.</p>
+<dl><dt>Implement</dt><dd>Enable breadcrumbs in the theme or SEO plugin.</dd><dt>Verify</dt><dd>Open a deep page.</dd><dt>Expected result</dt><dd>A trail from home to the current page.</dd><dt>Common mistake</dt><dd>Breadcrumbs through a category the page is not in.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/structured-data/breadcrumb" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-26"><h2>TEC-26: Important pages within a few clicks</h2>
+<p><span class="tag p-medium">Medium</span> Deep pages are found and revisited less.</p>
+<dl><dt>Implement</dt><dd>Link key pages from menus, hubs and related content.</dd><dt>Verify</dt><dd>Count clicks from the home page.</dd><dt>Expected result</dt><dd>Priority pages reachable in about three clicks.</dd><dt>Common mistake</dt><dd>Relying on the sitemap instead of links.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-27"><h2>TEC-27: No orphan pages</h2>
+<p><span class="tag p-medium">Medium</span> A page with no internal links is hard to find.</p>
+<dl><dt>Implement</dt><dd>Link each published page from a relevant page.</dd><dt>Verify</dt><dd>Compare sitemap URLs with crawled URLs.</dd><dt>Expected result</dt><dd>Every indexable URL has an internal link.</dd><dt>Common mistake</dt><dd>Publishing landing pages that nothing links to.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-28"><h2>TEC-28: Feeds and archives do not create duplicates</h2>
+<p><span class="tag p-low">Low</span> Many archive types repeat the same excerpts.</p>
+<dl><dt>Implement</dt><dd>Disable or noindex archives with no search value.</dd><dt>Verify</dt><dd>Open author, date and tag archives.</dd><dt>Expected result</dt><dd>Only useful archives are indexable.</dd><dt>Common mistake</dt><dd>Noindexing categories that bring traffic.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-29"><h2>TEC-29: Attachment pages redirect</h2>
+<p><span class="tag p-medium">Medium</span> Attachment pages are thin copies of an image.</p>
+<dl><dt>Implement</dt><dd>Redirect them to the file or the parent post.</dd><dt>Verify</dt><dd>Open an attachment URL.</dd><dt>Expected result</dt><dd>A redirect, not a thin page.</dd><dt>Common mistake</dt><dd>Leaving thousands of attachment pages indexed.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/media-library-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-30"><h2>TEC-30: Search results pages are not indexed</h2>
+<p><span class="tag p-medium">Medium</span> Internal search can create endless low value URLs.</p>
+<dl><dt>Implement</dt><dd>Keep ?s= results noindex.</dd><dt>Verify</dt><dd>Search the site and view source.</dd><dt>Expected result</dt><dd>noindex on result pages.</dd><dt>Common mistake</dt><dd>Blocking them in robots.txt while they are already indexed.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-31"><h2>TEC-31: Pagination uses crawlable links</h2>
+<p><span class="tag p-medium">Medium</span> Items on later pages need a path.</p>
+<dl><dt>Implement</dt><dd>Give each page its own URL and link to it.</dd><dt>Verify</dt><dd>Disable JavaScript and follow page 2.</dd><dt>Expected result</dt><dd>Each page is reachable by a link.</dd><dt>Common mistake</dt><dd>Canonicalising every page of a list to page 1.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-32"><h2>TEC-32: Favicon is set</h2>
+<p><span class="tag p-low">Low</span> It identifies the site in tabs and results.</p>
+<dl><dt>Implement</dt><dd>Set a site icon in the Customizer or Site settings.</dd><dt>Verify</dt><dd>Load the home page.</dd><dt>Expected result</dt><dd>The icon appears.</dd><dt>Common mistake</dt><dd>Using a very small or unreadable image.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-33"><h2>TEC-33: Language attribute is correct</h2>
+<p><span class="tag p-low">Low</span> It helps browsers and assistive technology.</p>
+<dl><dt>Implement</dt><dd>Set the site language in Settings, General.</dd><dt>Verify</dt><dd>View the html tag.</dd><dt>Expected result</dt><dd>lang matches the content language.</dd><dt>Common mistake</dt><dd>Leaving en-US on a site in another language.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-general-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-34"><h2>TEC-34: No security or manual action warnings</h2>
+<p><span class="tag p-critical">Critical</span> A hacked or penalised site can be removed or labelled.</p>
+<dl><dt>Implement</dt><dd>Fix the cause and request review.</dd><dt>Verify</dt><dd>Search Console, Security and Manual actions.</dd><dt>Expected result</dt><dd>No issues reported.</dd><dt>Common mistake</dt><dd>Requesting review before cleaning the site.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9044101" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="TEC-35"><h2>TEC-35: Server response time is reasonable</h2>
+<p><span class="tag p-high">High</span> A slow first byte delays everything after it.</p>
+<dl><dt>Implement</dt><dd>Use page caching and adequate hosting.</dd><dt>Verify</dt><dd>Measure TTFB for key templates.</dd><dt>Expected result</dt><dd>A consistent, low response time.</dd><dt>Common mistake</dt><dd>Testing only the cached home page.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-ttfb" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

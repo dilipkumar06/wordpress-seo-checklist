@@ -1,55 +1,69 @@
-# WordPress SEO Checklist
+# WordPress SEO Toolkit
 
-The order I follow to set up SEO on a WordPress site. Back up first.
+A free WordPress and WooCommerce SEO checklist that runs in your browser, part of **Dilip Kumar SEO Tools**: free, open-source tools for better website performance and search visibility.
 
-Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/).
+No account, no backend and no runtime dependencies.
 
-## 1. Before you start
-- [ ] Back up files and database
-- [ ] WordPress, theme and plugins are up to date
-- [ ] Settings > Reading: "Discourage search engines from indexing this site" is unticked on the live site
-- [ ] HTTPS works, and Site Address uses `https://`
+![Home page](assets/images/screenshot-home.jpg)
 
-## 2. Foundations
-- [ ] Settings > Permalinks: use a readable structure such as Post name. On an established site, plan 301 redirects before changing it
-- [ ] Install one SEO plugin (Rank Math or Yoast SEO), never two together
-- [ ] Sitemap loads and is submitted in Google Search Console
-- [ ] Google Analytics 4 is installed once, not twice
+## What it does
 
-## 3. SEO plugin settings
-- [ ] Title templates are set for posts, pages and archives
-- [ ] Thin archives (for example tag or author archives with little value) are set to noindex
-- [ ] Organisation or person details are filled in
-- [ ] Attachment pages redirect or are disabled
+- 250 checks in 13 categories, each with steps, verification, expected result, common mistake and reference.
+- Website projects that count only the checks that apply (shop, multilingual, local, migration).
+- Status, priority, target date, evidence and notes for every check.
+- Page analyzer for pasted HTML: title, description, canonical, robots, headings, images, links, social tags and JSON-LD.
+- Sitemap analyzer with CSV export, and a robots.txt tester.
+- Reports as PDF, CSV, JSON, Markdown, HTML or print.
+- Guides for common SEO, caching and builder plugins.
 
-## 4. Every page before publishing
-- [ ] One clear topic and search intent
-- [ ] Unique title and meta description
-- [ ] One main heading, with logical subheadings
-- [ ] Short, descriptive URL
-- [ ] Links to and from related pages
-- [ ] Images compressed, with useful alt text (empty alt for decoration)
+| ![Checklist](assets/images/screenshot-checklist.jpg) | ![Projects](assets/images/screenshot-projects.jpg) |
+|---|---|
 
-## 5. Speed
-- [ ] Page caching is on
-- [ ] Images are served at display size, in WebP or AVIF where possible
-- [ ] Unused plugins and themes are removed
-- [ ] A supported PHP version is in use
+## Run it
 
-## 6. Monthly
-- [ ] Check Search Console for indexing and Core Web Vitals problems
-- [ ] Fix broken links
-- [ ] Test that a backup can be restored
+Needs Node.js 20 or later.
+
+```bash
+git clone https://github.com/dilipkumar06/wordpress-seo-checklist.git
+cd wordpress-seo-checklist
+npm run build
+npm run serve
+```
+
+Then open http://localhost:4175/wordpress-seo-checklist/.
+
+`npm test` runs the tests and `npm run check` checks links and page basics.
+
+## Deploy
+
+In the repository, set Settings > Pages > Source to **GitHub Actions**. A push to `main` then builds and publishes the site. For another domain, build with `SITE_URL=https://example.com/ npm run build`.
+
+## Limitations
+
+- It does not fetch your website, so status codes, redirects and speed are not tested.
+- The page analyzer reads only the HTML you provide.
+- Checklist progress is your own record, not a Google score. Nothing here guarantees rankings or rich results.
+- Data stays in one browser. Export a copy to back it up or move it.
+- PDF reports show characters outside Latin-1 as `?`. Use HTML or Print for other scripts.
+- Reference links show where to read more; check them again as platforms change.
+- Plugin menu names differ between versions and were not checked against a specific release.
+- There is no WordPress plugin, browser extension, or Search Console or Analytics connection.
+
+## Short version
+
+The original one-page checklist is in [docs/quick-checklist.md](docs/quick-checklist.md).
+
+## Project
+
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md) · [MIT licence](LICENSE)
 
 ## Author and services
 
 **Dilip Kumar**, SEO & Website Optimization Specialist, 6+ years in SEO. [LinkedIn](https://www.linkedin.com/in/dilipkumar06/) · [GitHub](https://github.com/dilipkumar06/)
 
-Need help resolving WordPress SEO issues? I take on technical SEO and WordPress optimization work. Services include technical and on-page SEO, WordPress, WooCommerce and e-commerce SEO, Core Web Vitals and speed optimization, structured data, SEO audits, crawling and indexing, website migration, local SEO, consulting and ongoing maintenance.
+Need help resolving WordPress SEO issues? Get professional assistance with technical SEO, WooCommerce and website optimization. [Discuss your project on LinkedIn](https://www.linkedin.com/in/dilipkumar06/). Stuck using the toolkit? [Open an issue](https://github.com/dilipkumar06/wordpress-seo-checklist/issues); that is free.
 
-[Discuss your project on LinkedIn](https://www.linkedin.com/in/dilipkumar06/). Stuck using this checklist? [Open an issue](https://github.com/dilipkumar06/wordpress-seo-checklist/issues); that is free.
+## Explore More Free SEO Tools
 
-## Related open-source projects
-
-- [Core Web Vitals Toolkit](https://github.com/dilipkumar06/core-web-vitals-checklist) ([live app](https://dilipkumar06.github.io/core-web-vitals-checklist/))
-- [Schema Markup Toolkit](https://github.com/dilipkumar06/schema-markup-templates) ([live app](https://dilipkumar06.github.io/schema-markup-templates/))
+- [Core Web Vitals Toolkit](https://github.com/dilipkumar06/core-web-vitals-checklist) ([live app](https://dilipkumar06.github.io/core-web-vitals-checklist/)): test pages and work through performance checks.
+- [Schema Markup Toolkit](https://github.com/dilipkumar06/schema-markup-templates) ([live app](https://dilipkumar06.github.io/schema-markup-templates/)): generate and validate JSON-LD.

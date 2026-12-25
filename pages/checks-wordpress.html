@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>WordPress configuration checklist for WordPress</title>
+<meta name="description" content="20 wordpress configuration checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-wordpress.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WordPress configuration checklist for WordPress">
+<meta property="og:description" content="20 wordpress configuration checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-wordpress.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>WordPress configuration</h1><p>20 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=wordpress">Track these in the checklist</a></p>
+<section class="check" id="WP-01"><h2>WP-01: WordPress core is current</h2>
+<p><span class="tag p-critical">Critical</span> Updates fix security faults and bugs.</p>
+<dl><dt>Implement</dt><dd>Back up, then update.</dd><dt>Verify</dt><dd>Dashboard, Updates.</dd><dt>Expected result</dt><dd>Current release.</dd><dt>Common mistake</dt><dd>Updating live without a backup.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/updating-wordpress/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-02"><h2>WP-02: Plugins and themes are current</h2>
+<p><span class="tag p-critical">Critical</span> Outdated code is a common way in.</p>
+<dl><dt>Implement</dt><dd>Update on a schedule after testing.</dd><dt>Verify</dt><dd>Dashboard, Updates.</dd><dt>Expected result</dt><dd>No pending updates.</dd><dt>Common mistake</dt><dd>Auto-updating a checkout plugin without checks.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/updating-wordpress/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-03"><h2>WP-03: Unused plugins removed</h2>
+<p><span class="tag p-high">High</span> Inactive code still needs patching.</p>
+<dl><dt>Implement</dt><dd>Delete plugins you do not use.</dd><dt>Verify</dt><dd>Plugins screen.</dd><dt>Expected result</dt><dd>Only plugins in use.</dd><dt>Common mistake</dt><dd>Deactivating and leaving them installed.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/security/hardening/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-04"><h2>WP-04: Unused themes removed</h2>
+<p><span class="tag p-medium">Medium</span> Old themes are another target.</p>
+<dl><dt>Implement</dt><dd>Keep the active theme, its parent and one default.</dd><dt>Verify</dt><dd>Appearance, Themes.</dd><dt>Expected result</dt><dd>No stale themes.</dd><dt>Common mistake</dt><dd>Deleting the parent of a child theme.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/security/hardening/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-05"><h2>WP-05: Child theme used for code changes</h2>
+<p><span class="tag p-medium">Medium</span> Updates overwrite parent theme edits.</p>
+<dl><dt>Implement</dt><dd>Put custom code in a child theme or small plugin.</dd><dt>Verify</dt><dd>Check the active theme.</dd><dt>Expected result</dt><dd>Custom code survives updates.</dd><dt>Common mistake</dt><dd>Editing the parent theme.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-06"><h2>WP-06: One SEO plugin only</h2>
+<p><span class="tag p-critical">Critical</span> Two print duplicate tags and sitemaps.</p>
+<dl><dt>Implement</dt><dd>Keep one and remove the other after migrating settings.</dd><dt>Verify</dt><dd>View source for duplicate tags.</dd><dt>Expected result</dt><dd>One set of SEO tags.</dd><dt>Common mistake</dt><dd>Running Yoast and Rank Math together.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-07"><h2>WP-07: One caching plugin only</h2>
+<p><span class="tag p-high">High</span> Stacked caches cause stale and broken pages.</p>
+<dl><dt>Implement</dt><dd>Choose one page cache that suits the host.</dd><dt>Verify</dt><dd>Plugins screen.</dd><dt>Expected result</dt><dd>One page caching layer in WordPress.</dd><dt>Common mistake</dt><dd>Adding a second plugin for one feature.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-08"><h2>WP-08: Site title and tagline set</h2>
+<p><span class="tag p-low">Low</span> Default text appears in titles and feeds.</p>
+<dl><dt>Implement</dt><dd>Edit Settings, General.</dd><dt>Verify</dt><dd>View the home page title.</dd><dt>Expected result</dt><dd>A real name and no default tagline.</dd><dt>Common mistake</dt><dd>Leaving Just another WordPress site.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-general-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-09"><h2>WP-09: Timezone and date format set</h2>
+<p><span class="tag p-low">Low</span> Wrong times confuse scheduled posts and lastmod.</p>
+<dl><dt>Implement</dt><dd>Set the site timezone.</dd><dt>Verify</dt><dd>Settings, General.</dd><dt>Expected result</dt><dd>Correct local time.</dd><dt>Common mistake</dt><dd>Using a UTC offset that ignores daylight saving.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-general-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-10"><h2>WP-10: Home page displays the intended content</h2>
+<p><span class="tag p-medium">Medium</span> A blog list as home can hide the business.</p>
+<dl><dt>Implement</dt><dd>Choose a static page or posts in Settings, Reading.</dd><dt>Verify</dt><dd>Open the home page.</dd><dt>Expected result</dt><dd>The page you intend to rank.</dd><dt>Common mistake</dt><dd>Leaving Sample Page in the menu.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-reading-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-11"><h2>WP-11: Sample content deleted</h2>
+<p><span class="tag p-low">Low</span> Hello World and Sample Page are thin pages.</p>
+<dl><dt>Implement</dt><dd>Delete them.</dd><dt>Verify</dt><dd>Search the site for them.</dd><dt>Expected result</dt><dd>No default content.</dd><dt>Common mistake</dt><dd>Trashing but not emptying the trash.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-12"><h2>WP-12: Categories are planned</h2>
+<p><span class="tag p-medium">Medium</span> Too many categories create thin archives.</p>
+<dl><dt>Implement</dt><dd>Keep a small, clear set.</dd><dt>Verify</dt><dd>Posts, Categories.</dd><dt>Expected result</dt><dd>Each category has a purpose and posts.</dd><dt>Common mistake</dt><dd>Using Uncategorized for everything.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-13"><h2>WP-13: Tags used sparingly</h2>
+<p><span class="tag p-low">Low</span> One-off tags create many thin pages.</p>
+<dl><dt>Implement</dt><dd>Remove unused tags or noindex tag archives.</dd><dt>Verify</dt><dd>Posts, Tags.</dd><dt>Expected result</dt><dd>No mass of single-post tags.</dd><dt>Common mistake</dt><dd>Adding ten new tags per post.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-14"><h2>WP-14: Author archives fit the site</h2>
+<p><span class="tag p-low">Low</span> On a single author site they copy the blog.</p>
+<dl><dt>Implement</dt><dd>Disable or noindex them.</dd><dt>Verify</dt><dd>Open an author URL.</dd><dt>Expected result</dt><dd>No duplicate archive indexed.</dd><dt>Common mistake</dt><dd>Exposing login names in author URLs.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-15"><h2>WP-15: Media has sensible file names</h2>
+<p><span class="tag p-low">Low</span> Names give a small hint about images.</p>
+<dl><dt>Implement</dt><dd>Rename before upload.</dd><dt>Verify</dt><dd>Media Library.</dd><dt>Expected result</dt><dd>Descriptive names.</dd><dt>Common mistake</dt><dd>Uploading IMG_1234.jpg.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/google-images" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-16"><h2>WP-16: Scheduled tasks run</h2>
+<p><span class="tag p-medium">Medium</span> Failed cron stops scheduled posts and sitemaps.</p>
+<dl><dt>Implement</dt><dd>Fix WP-Cron or use a server cron.</dd><dt>Verify</dt><dd>Site Health scheduled events.</dd><dt>Expected result</dt><dd>Events run on time.</dd><dt>Common mistake</dt><dd>Disabling WP-Cron without a replacement.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/plugins/cron/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-17"><h2>WP-17: Trackbacks and pingbacks reviewed</h2>
+<p><span class="tag p-low">Low</span> They attract spam.</p>
+<dl><dt>Implement</dt><dd>Disable if unused.</dd><dt>Verify</dt><dd>Settings, Discussion.</dd><dt>Expected result</dt><dd>Disabled when not needed.</dd><dt>Common mistake</dt><dd>Leaving defaults on a brochure site.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-discussion-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-18"><h2>WP-18: Multisite and subfolder installs mapped</h2>
+<p><span class="tag p-low">Low</span> Extra installs may be indexed unnoticed.</p>
+<dl><dt>Implement</dt><dd>List every WordPress install on the domain.</dd><dt>Verify</dt><dd>Check hosting file manager.</dd><dt>Expected result</dt><dd>No forgotten test installs.</dd><dt>Common mistake</dt><dd>Leaving /old/ or /test/ public.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-19"><h2>WP-19: Page builder output is reasonable</h2>
+<p><span class="tag p-medium">Medium</span> Heavy markup slows rendering.</p>
+<dl><dt>Implement</dt><dd>Remove unused widgets and addons.</dd><dt>Verify</dt><dd>Inspect DOM size on key pages.</dd><dt>Expected result</dt><dd>No unused builder modules loading.</dd><dt>Common mistake</dt><dd>Nesting many containers for spacing.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-inp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="WP-20"><h2>WP-20: Administrator accounts reviewed</h2>
+<p><span class="tag p-high">High</span> Old admin users are a risk.</p>
+<dl><dt>Implement</dt><dd>Remove or downgrade accounts not in use.</dd><dt>Verify</dt><dd>Users screen.</dd><dt>Expected result</dt><dd>Only current staff are administrators.</dd><dt>Common mistake</dt><dd>Sharing one admin login.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/security/hardening/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

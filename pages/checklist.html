@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Interactive WordPress SEO checklist</title>
+<meta name="description" content="Track 250 WordPress and WooCommerce SEO checks with status, evidence and notes.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checklist.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Interactive WordPress SEO checklist">
+<meta property="og:description" content="Track 250 WordPress and WooCommerce SEO checks with status, evidence and notes.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checklist.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/pages/checklist.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html" aria-current="page">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Checklist</h1>
+<p id="summary" aria-live="polite">Loading checks.</p>
+<form id="filters" class="row filters">
+<label>Project<select name="project"></select></label><label>Search<input name="q" type="search"></label>
+<label>Category<select id="category" name="category"><option value="">All</option><option value="technical">Technical SEO</option><option value="woocommerce">WooCommerce SEO</option><option value="onpage">On-page SEO</option><option value="crawling">Crawling and indexing</option><option value="performance">Performance and Core Web Vitals</option><option value="wordpress">WordPress configuration</option><option value="structured">Structured data</option><option value="security">Security and maintenance</option><option value="content">Content optimization</option><option value="plugin">SEO plugin configuration</option><option value="international">International and local SEO</option><option value="analytics">Analytics and tracking</option><option value="migration">Website migration</option></select></label>
+<label>Priority<select id="priority" name="priority"><option value="">All</option><option value="Critical">Critical</option><option value="High">High</option><option value="Medium">Medium</option><option value="Low">Low</option></select></label>
+<label>Status<select id="status-filter" name="status"><option value="">All</option><option value="not-started">Not started</option><option value="in-progress">In progress</option><option value="needs-review">Needs review</option><option value="passed">Passed</option><option value="failed">Failed</option><option value="completed">Completed</option><option value="na">Not applicable</option></select></label>
+<button type="reset">Clear filters</button><button type="button" id="reset-all">Reset project progress</button>
+</form>
+<div id="list"></div>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

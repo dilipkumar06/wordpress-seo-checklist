@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dilipkumar06.github.io/wordpress-seo-checklist/sitemap.xml

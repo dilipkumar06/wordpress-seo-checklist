@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Performance plugin guides</title>
+<meta name="description" content="Safe setup notes for WP Rocket, LiteSpeed Cache, W3 Total Cache and WP Super Cache.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/performance-plugins.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Performance plugin guides">
+<meta property="og:description" content="Safe setup notes for WP Rocket, LiteSpeed Cache, W3 Total Cache and WP Super Cache.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/performance-plugins.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Performance plugin guides</h1><p>Use one page cache only, and do not switch on every option.</p><h2>Change settings safely</h2><ul><li>Take a restorable backup and work on staging first.</li><li>Change one setting, then check the home page, a post, a form and checkout.</li><li>Write down what you changed so you can switch it off again.</li><li>After going live, clear caches and test while logged out.</li></ul><section id="wp-rocket"><h2>WP Rocket</h2><p>Paid page caching and file optimisation.</p><ul><li>Keep page caching on and note what is enabled by default.</li><li>Try one file optimisation option at a time.</li><li>Confirm cart, checkout and account pages are excluded.</li></ul><p><strong>Watch out:</strong> Delaying JavaScript can break menus, consent banners and payment buttons. <a href="https://docs.wp-rocket.me/" rel="noopener">Official documentation</a></p></section>
+<section id="litespeed-cache"><h2>LiteSpeed Cache</h2><p>Caching and optimisation; server-level caching needs a LiteSpeed server.</p><ul><li>Check the host runs LiteSpeed before expecting page caching.</li><li>Enable cache, then test logged out.</li><li>Add image and CSS options one at a time.</li></ul><p><strong>Watch out:</strong> Aggressive CSS or JavaScript combining can break layouts. <a href="https://docs.litespeedtech.com/lscache/lscwp/" rel="noopener">Official documentation</a></p></section>
+<section id="w3-total-cache"><h2>W3 Total Cache</h2><p>Page, object, database and browser caching.</p><ul><li>Start with page and browser caching only.</li><li>Add object or database caching only when the host supports it.</li><li>Purge after theme or plugin updates.</li></ul><p><strong>Watch out:</strong> Turning everything on often slows shared hosting. <a href="https://wordpress.org/plugins/w3-total-cache/" rel="noopener">Official documentation</a></p></section>
+<section id="wp-super-cache"><h2>WP Super Cache</h2><p>Simple static page caching.</p><ul><li>Turn caching on with the simple delivery method first.</li><li>Exclude dynamic pages.</li><li>Check that logged-out visitors receive cached pages.</li></ul><p><strong>Watch out:</strong> It does not optimise CSS, JavaScript or images. <a href="https://wordpress.org/plugins/wp-super-cache/" rel="noopener">Official documentation</a></p></section><p class="muted">Menu names differ between plugin versions and were not checked against a specific release.</p>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Website SEO projects and dashboard</title>
+<meta name="description" content="Create a project for each WordPress site, choose what applies and see progress by category.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/projects.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Website SEO projects and dashboard">
+<meta property="og:description" content="Create a project for each WordPress site, choose what applies and see progress by category.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/projects.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/pages/projects.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html" aria-current="page">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Projects</h1>
+<p>Saved in this browser only. Clearing site data removes them, so export a copy now and then.</p>
+<div class="row"><label>Project<select id="project"></select></label><button type="button" id="new">New</button><button type="button" id="duplicate">Duplicate</button><button type="button" id="archive">Archive</button><button type="button" id="delete">Delete</button></div>
+<form id="settings">
+<div class="row"><label>Name<input name="name" maxlength="80" required></label><label>Website address<input name="url" maxlength="200" inputmode="url"></label><label>Website type<select id="type" name="type"><option value="Business site">Business site</option><option value="Blog or publisher">Blog or publisher</option><option value="Online shop">Online shop</option><option value="Other">Other</option></select></label><label>SEO plugin<select id="seo" name="seo"><option value="None or not sure">None or not sure</option><option value="Yoast SEO">Yoast SEO</option><option value="Rank Math">Rank Math</option><option value="AIOSEO">AIOSEO</option><option value="SEOPress">SEOPress</option></select></label><label>Caching<select id="cache" name="cache"><option value="None or not sure">None or not sure</option><option value="WP Rocket">WP Rocket</option><option value="LiteSpeed Cache">LiteSpeed Cache</option><option value="W3 Total Cache">W3 Total Cache</option><option value="WP Super Cache">WP Super Cache</option><option value="Host caching">Host caching</option></select></label></div>
+<fieldset><legend>About this site</legend><label class="inline"><input type="checkbox" name="flag-woo"> Uses WooCommerce</label><label class="inline"><input type="checkbox" name="flag-multilingual"> More than one language</label><label class="inline"><input type="checkbox" name="flag-local"> Serves a local area</label><label class="inline"><input type="checkbox" name="flag-migration"> Migration planned</label></fieldset>
+<fieldset><legend>Checklist categories</legend><label class="inline"><input type="checkbox" name="cat-technical" checked> Technical SEO</label><label class="inline"><input type="checkbox" name="cat-woocommerce" checked> WooCommerce SEO</label><label class="inline"><input type="checkbox" name="cat-onpage" checked> On-page SEO</label><label class="inline"><input type="checkbox" name="cat-crawling" checked> Crawling and indexing</label><label class="inline"><input type="checkbox" name="cat-performance" checked> Performance and Core Web Vitals</label><label class="inline"><input type="checkbox" name="cat-wordpress" checked> WordPress configuration</label><label class="inline"><input type="checkbox" name="cat-structured" checked> Structured data</label><label class="inline"><input type="checkbox" name="cat-security" checked> Security and maintenance</label><label class="inline"><input type="checkbox" name="cat-content" checked> Content optimization</label><label class="inline"><input type="checkbox" name="cat-plugin" checked> SEO plugin configuration</label><label class="inline"><input type="checkbox" name="cat-international" checked> International and local SEO</label><label class="inline"><input type="checkbox" name="cat-analytics" checked> Analytics and tracking</label><label class="inline"><input type="checkbox" name="cat-migration" checked> Website migration</label></fieldset>
+</form>
+<div class="row"><button type="button" id="export">Export projects</button><label>Import projects<input type="file" id="import" accept=".json,application/json"></label></div>
+<h2>Dashboard</h2>
+<div id="dashboard" aria-live="polite"></div>
+<p class="notice cta" data-after="#dashboard" hidden><strong>Need help resolving WordPress SEO issues?</strong> Get professional assistance with technical SEO, WooCommerce and website optimization. <a href="enquiry.html" data-cta="contextual">Discuss Your Project</a> · <a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">Connect on LinkedIn</a></p>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>
