@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Analytics and tracking checklist for WordPress</title>
+<meta name="description" content="10 analytics and tracking checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-analytics.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Analytics and tracking checklist for WordPress">
+<meta property="og:description" content="10 analytics and tracking checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-analytics.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Analytics and tracking</h1><p>10 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=analytics">Track these in the checklist</a></p>
+<section class="check" id="ANA-01"><h2>ANA-01: One analytics tag installed</h2>
+<p><span class="tag p-high">High</span> Two tags inflate numbers.</p>
+<dl><dt>Implement</dt><dd>Install through one method.</dd><dt>Verify</dt><dd>Tag Assistant.</dd><dt>Expected result</dt><dd>One page view per load.</dd><dt>Common mistake</dt><dd>Plugin plus theme snippet.</dd></dl>
+<p class="muted"><a href="https://support.google.com/analytics/answer/9304153" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-02"><h2>ANA-02: Consent handled as required</h2>
+<p><span class="tag p-high">High</span> Laws differ on tracking consent.</p>
+<dl><dt>Implement</dt><dd>Use a consent tool where needed.</dd><dt>Verify</dt><dd>Visit as a new user.</dd><dt>Expected result</dt><dd>Tracking follows the choice.</dd><dt>Common mistake</dt><dd>Firing tags before consent where required.</dd></dl>
+<p class="muted"><a href="https://support.google.com/analytics/answer/9304153" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-03"><h2>ANA-03: Key events defined</h2>
+<p><span class="tag p-medium">Medium</span> Page views do not show results.</p>
+<dl><dt>Implement</dt><dd>Mark enquiries, sales and calls.</dd><dt>Verify</dt><dd>Trigger each once.</dd><dt>Expected result</dt><dd>Events recorded.</dd><dt>Common mistake</dt><dd>Counting every click as a conversion.</dd></dl>
+<p class="muted"><a href="https://support.google.com/analytics/answer/9267568" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-04"><h2>ANA-04: Ecommerce events on shops</h2>
+<p><span class="tag p-medium">Medium</span> Revenue needs purchase events.</p>
+<dl><dt>Implement</dt><dd>Send GA4 ecommerce events.</dd><dt>Verify</dt><dd>Place a test order.</dd><dt>Expected result</dt><dd>One purchase with value.</dd><dt>Common mistake</dt><dd>Counting the thank you page twice.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/analytics/devguides/collection/ga4/ecommerce" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-05"><h2>ANA-05: Internal traffic filtered</h2>
+<p><span class="tag p-low">Low</span> Your visits distort data.</p>
+<dl><dt>Implement</dt><dd>Define internal traffic.</dd><dt>Verify</dt><dd>Realtime test.</dd><dt>Expected result</dt><dd>Team visits excluded.</dd><dt>Common mistake</dt><dd>Filtering without testing.</dd></dl>
+<p class="muted"><a href="https://support.google.com/analytics/answer/9304153" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-06"><h2>ANA-06: Search Console linked to Analytics</h2>
+<p><span class="tag p-low">Low</span> Queries and behaviour in one place.</p>
+<dl><dt>Implement</dt><dd>Link the properties.</dd><dt>Verify</dt><dd>Admin links.</dd><dt>Expected result</dt><dd>Linked.</dd><dt>Common mistake</dt><dd>Linking the wrong property.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9008080" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-07"><h2>ANA-07: No personal data in URLs or events</h2>
+<p><span class="tag p-critical">Critical</span> It breaches policy and privacy.</p>
+<dl><dt>Implement</dt><dd>Strip emails and names.</dd><dt>Verify</dt><dd>Review page URLs.</dd><dt>Expected result</dt><dd>No personal data.</dd><dt>Common mistake</dt><dd>Email address in a thank you URL.</dd></dl>
+<p class="muted"><a href="https://support.google.com/analytics/answer/9304153" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-08"><h2>ANA-08: Performance reviewed monthly</h2>
+<p><span class="tag p-low">Low</span> Trends show problems early.</p>
+<dl><dt>Implement</dt><dd>Compare clicks, pages and queries.</dd><dt>Verify</dt><dd>Search Console Performance.</dd><dt>Expected result</dt><dd>Written notes.</dd><dt>Common mistake</dt><dd>Reacting to one day.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9008080" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-09"><h2>ANA-09: Data access limited</h2>
+<p><span class="tag p-medium">Medium</span> Former staff may still have access.</p>
+<dl><dt>Implement</dt><dd>Review users.</dd><dt>Verify</dt><dd>Property access.</dd><dt>Expected result</dt><dd>Only current people.</dd><dt>Common mistake</dt><dd>Shared logins.</dd></dl>
+<p class="muted"><a href="https://support.google.com/analytics/answer/9304153" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="ANA-10"><h2>ANA-10: Baseline recorded before changes</h2>
+<p><span class="tag p-medium">Medium</span> Without it you cannot show effect.</p>
+<dl><dt>Implement</dt><dd>Export key figures.</dd><dt>Verify</dt><dd>Saved file.</dd><dt>Expected result</dt><dd>Dated baseline.</dd><dt>Common mistake</dt><dd>Claiming results with no before figure.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9008080" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

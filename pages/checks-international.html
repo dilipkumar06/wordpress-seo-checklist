@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>International and local SEO checklist for WordPress</title>
+<meta name="description" content="10 international and local seo checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-international.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="International and local SEO checklist for WordPress">
+<meta property="og:description" content="10 international and local seo checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-international.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>International and local SEO</h1><p>10 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=international">Track these in the checklist</a></p>
+<section class="check" id="INT-01"><h2>INT-01: One URL per language</h2>
+<p><span class="tag p-high">High</span> Each language needs its own address.</p>
+<dl><dt>Implement</dt><dd>Use subfolders, subdomains or domains consistently.</dd><dt>Verify</dt><dd>Switch language and read the URL.</dd><dt>Expected result</dt><dd>A distinct URL per version.</dd><dt>Common mistake</dt><dd>Changing language by cookie only.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-02"><h2>INT-02: hreflang is reciprocal</h2>
+<p><span class="tag p-high">High</span> One-way annotations are ignored.</p>
+<dl><dt>Implement</dt><dd>Let WPML, Polylang or TranslatePress output pairs.</dd><dt>Verify</dt><dd>View source on both versions.</dd><dt>Expected result</dt><dd>Each version lists itself and the others.</dd><dt>Common mistake</dt><dd>Pointing to redirected URLs.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-03"><h2>INT-03: Valid language and region codes</h2>
+<p><span class="tag p-medium">Medium</span> Wrong codes are ignored.</p>
+<dl><dt>Implement</dt><dd>Use ISO 639-1 and optional ISO 3166-1.</dd><dt>Verify</dt><dd>Read the hreflang values.</dd><dt>Expected result</dt><dd>Codes such as en-GB.</dd><dt>Common mistake</dt><dd>Using en-UK.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-04"><h2>INT-04: x-default provided where useful</h2>
+<p><span class="tag p-low">Low</span> It names a fallback page.</p>
+<dl><dt>Implement</dt><dd>Point it to the selector or default version.</dd><dt>Verify</dt><dd>View source.</dd><dt>Expected result</dt><dd>One x-default when needed.</dd><dt>Common mistake</dt><dd>Using it on every language.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/international/localized-versions" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-05"><h2>INT-05: No forced redirect by IP</h2>
+<p><span class="tag p-medium">Medium</span> Crawlers may see only one version.</p>
+<dl><dt>Implement</dt><dd>Offer a link to switch instead.</dd><dt>Verify</dt><dd>Browse from another region.</dd><dt>Expected result</dt><dd>All versions stay reachable.</dd><dt>Common mistake</dt><dd>Auto redirecting all visitors.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-06"><h2>INT-06: Translations are reviewed</h2>
+<p><span class="tag p-medium">Medium</span> Raw machine output reads poorly.</p>
+<dl><dt>Implement</dt><dd>Have a person check important pages.</dd><dt>Verify</dt><dd>Read them.</dd><dt>Expected result</dt><dd>Natural text including titles.</dd><dt>Common mistake</dt><dd>Translating body text but not metadata.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-07"><h2>INT-07: Google Business Profile accurate</h2>
+<p><span class="tag p-high">High</span> It drives local listings.</p>
+<dl><dt>Implement</dt><dd>Claim it and keep details current.</dd><dt>Verify</dt><dd>Search the business name.</dd><dt>Expected result</dt><dd>Correct name, hours and category.</dd><dt>Common mistake</dt><dd>Adding keywords to the business name.</dd></dl>
+<p class="muted"><a href="https://support.google.com/business/answer/3038177" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-08"><h2>INT-08: Name, address and phone consistent</h2>
+<p><span class="tag p-medium">Medium</span> Conflicts reduce trust.</p>
+<dl><dt>Implement</dt><dd>Use the same details everywhere.</dd><dt>Verify</dt><dd>Compare site and profiles.</dd><dt>Expected result</dt><dd>Identical details.</dd><dt>Common mistake</dt><dd>Different numbers per directory.</dd></dl>
+<p class="muted"><a href="https://support.google.com/business/answer/3038177" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-09"><h2>INT-09: Location pages are distinct</h2>
+<p><span class="tag p-medium">Medium</span> Copied city pages are doorway pages.</p>
+<dl><dt>Implement</dt><dd>Write real local information per location.</dd><dt>Verify</dt><dd>Compare the pages.</dd><dt>Expected result</dt><dd>Each has unique substance.</dd><dt>Common mistake</dt><dd>Swapping only the city name.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="INT-10"><h2>INT-10: Currency and contact suit the region</h2>
+<p><span class="tag p-low">Low</span> Buyers need to know terms.</p>
+<dl><dt>Implement</dt><dd>Show currency, shipping area and contact.</dd><dt>Verify</dt><dd>Open key pages.</dd><dt>Expected result</dt><dd>Clear regional terms.</dd><dt>Common mistake</dt><dd>Showing one currency to all without saying.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/specialty/ecommerce" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

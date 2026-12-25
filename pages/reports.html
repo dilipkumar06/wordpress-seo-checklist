@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>WordPress SEO report generator</title>
+<meta name="description" content="Export a WordPress SEO checklist report as PDF, CSV, JSON, Markdown, HTML or print.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/reports.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WordPress SEO report generator">
+<meta property="og:description" content="Export a WordPress SEO checklist report as PDF, CSV, JSON, Markdown, HTML or print.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/reports.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/pages/reports.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html" aria-current="page">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Reports</h1>
+<form id="report">
+<div class="row"><label>Project<select name="project"></select></label><label>Prepared by (optional)<input name="brand" maxlength="80"></label><label>Contact or note (optional)<input name="note" maxlength="300"></label></div>
+<label class="inline"><input type="checkbox" name="credit" checked> Add toolkit attribution and a help link</label>
+<div class="row"><button type="button" data-format="pdf">PDF</button><button type="button" data-format="csv">CSV</button><button type="button" data-format="json">JSON</button><button type="button" data-format="md">Markdown</button><button type="button" data-format="html">HTML</button><button type="button" data-format="print">Print</button></div>
+<p class="muted">PDF uses standard fonts, so characters outside Latin-1 (for example Hindi or Chinese) show as "?". Use HTML or Print for those.</p>
+</form>
+<p class="notice cta" data-after="#preview" hidden><strong>Need help resolving WordPress SEO issues?</strong> Get professional assistance with technical SEO, WooCommerce and website optimization. <a href="enquiry.html" data-cta="contextual">Discuss Your Project</a> · <a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">Connect on LinkedIn</a></p>
+<h2>Preview</h2><div id="preview" class="report"></div>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>WordPress integration notes</title>
+<meta name="description" content="SEO notes for WooCommerce, page builders, Site Kit, multilingual plugins and Redirection.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/integrations.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="WordPress integration notes">
+<meta property="og:description" content="SEO notes for WooCommerce, page builders, Site Kit, multilingual plugins and Redirection.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/integrations.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>WordPress integration notes</h1><p>What to check when these are installed.</p><h2>Change settings safely</h2><ul><li>Take a restorable backup and work on staging first.</li><li>Change one setting, then check the home page, a post, a form and checkout.</li><li>Write down what you changed so you can switch it off again.</li><li>After going live, clear caches and test while logged out.</li></ul><section id="woocommerce"><h2>WooCommerce</h2><p>Shop pages, products and checkout.</p><ul><li>Keep cart, checkout and account out of search and page caches.</li><li>Set the product permalink base once.</li><li>Check that only one source outputs Product markup.</li></ul><p><strong>Watch out:</strong> See the WooCommerce checklist category. <a href="https://woocommerce.com/documentation/" rel="noopener">Official documentation</a></p></section>
+<section id="elementor"><h2>Elementor</h2><p>Page builder.</p><ul><li>Keep one H1 per page.</li><li>Remove unused widgets and addon packs.</li><li>Keep builder templates out of the sitemap.</li></ul><p><strong>Watch out:</strong> Deep nesting adds page weight. <a href="https://elementor.com/help/" rel="noopener">Official documentation</a></p></section>
+<section id="divi"><h2>Divi</h2><p>Theme and builder.</p><ul><li>Check heading levels in modules.</li><li>Review its performance options one at a time.</li><li>Keep library layouts out of search.</li></ul><p><strong>Watch out:</strong> Switching away later can leave shortcodes behind. <a href="https://help.elegantthemes.com/" rel="noopener">Official documentation</a></p></section>
+<section id="gutenberg-block-editor-"><h2>Gutenberg (block editor)</h2><p>The default WordPress editor.</p><ul><li>Use heading blocks in order.</li><li>Fill alt text on image blocks.</li><li>Avoid unnecessary block plugins.</li></ul><p><strong>Watch out:</strong> Block plugins can each add their own CSS and scripts. <a href="https://wordpress.org/documentation/article/wordpress-block-editor/" rel="noopener">Official documentation</a></p></section>
+<section id="bricks"><h2>Bricks</h2><p>Theme-based builder.</p><ul><li>Set semantic tags on containers and headings.</li><li>Keep templates out of search.</li><li>Test query loops for crawlable links.</li></ul><p><strong>Watch out:</strong> Custom elements default to generic tags. <a href="https://academy.bricksbuilder.io/" rel="noopener">Official documentation</a></p></section>
+<section id="site-kit-by-google"><h2>Site Kit by Google</h2><p>Connects Search Console, Analytics and PageSpeed Insights.</p><ul><li>Connect with an account that owns the property.</li><li>Make sure Analytics is not also added by the theme.</li><li>Review who has dashboard access.</li></ul><p><strong>Watch out:</strong> A second analytics tag double counts. <a href="https://sitekit.withgoogle.com/documentation/" rel="noopener">Official documentation</a></p></section>
+<section id="wpml"><h2>WPML</h2><p>Multilingual sites.</p><ul><li>Pick one URL format for languages.</li><li>Translate titles, descriptions and slugs.</li><li>Check hreflang pairs in page source.</li></ul><p><strong>Watch out:</strong> Changing URL format later needs redirects. <a href="https://wpml.org/documentation/" rel="noopener">Official documentation</a></p></section>
+<section id="polylang"><h2>Polylang</h2><p>Multilingual sites.</p><ul><li>Set languages and URL structure before publishing.</li><li>Link each translation to its original.</li><li>Check hreflang output.</li></ul><p><strong>Watch out:</strong> Untranslated taxonomies can create mixed-language archives. <a href="https://wordpress.org/plugins/polylang/" rel="noopener">Official documentation</a></p></section>
+<section id="translatepress"><h2>TranslatePress</h2><p>Front-end translation.</p><ul><li>Confirm each language has its own URL.</li><li>Translate metadata, not only body text.</li><li>Check hreflang output.</li></ul><p><strong>Watch out:</strong> Review automatic translations before publishing. <a href="https://translatepress.com/docs/" rel="noopener">Official documentation</a></p></section>
+<section id="redirection"><h2>Redirection</h2><p>Manages redirects and logs 404 errors.</p><ul><li>Import or enter a one-to-one redirect map.</li><li>Test each rule.</li><li>Review the 404 log and limit log retention.</li></ul><p><strong>Watch out:</strong> Large logs grow the database. <a href="https://redirection.me/support/" rel="noopener">Official documentation</a></p></section><p class="muted">Menu names differ between plugin versions and were not checked against a specific release.</p>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>SEO plugin configuration checklist for WordPress</title>
+<meta name="description" content="15 seo plugin configuration checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-plugin.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SEO plugin configuration checklist for WordPress">
+<meta property="og:description" content="15 seo plugin configuration checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-plugin.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>SEO plugin configuration</h1><p>15 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=plugin">Track these in the checklist</a></p>
+<section class="check" id="PLG-01"><h2>PLG-01: Setup wizard completed with real details</h2>
+<p><span class="tag p-medium">Medium</span> Defaults may be wrong.</p>
+<dl><dt>Implement</dt><dd>Run the wizard and review each answer.</dd><dt>Verify</dt><dd>Plugin settings.</dd><dt>Expected result</dt><dd>Correct site type and name.</dd><dt>Common mistake</dt><dd>Accepting every default.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-02"><h2>PLG-02: Title templates set per post type</h2>
+<p><span class="tag p-high">High</span> Good defaults cover new content.</p>
+<dl><dt>Implement</dt><dd>Edit templates for posts, pages, products and terms.</dd><dt>Verify</dt><dd>Create a draft and preview.</dd><dt>Expected result</dt><dd>Sensible titles.</dd><dt>Common mistake</dt><dd>Including the site name twice.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/title-link" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-03"><h2>PLG-03: Description templates reviewed</h2>
+<p><span class="tag p-low">Low</span> Automatic text can be poor.</p>
+<dl><dt>Implement</dt><dd>Use excerpts or leave empty.</dd><dt>Verify</dt><dd>View source.</dd><dt>Expected result</dt><dd>No broken placeholders.</dd><dt>Common mistake</dt><dd>Visible variable names in results.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/snippet" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-04"><h2>PLG-04: Index settings per content type</h2>
+<p><span class="tag p-critical">Critical</span> One switch can hide a section.</p>
+<dl><dt>Implement</dt><dd>Review each post type and taxonomy.</dd><dt>Verify</dt><dd>Plugin search appearance.</dd><dt>Expected result</dt><dd>Only intended types indexed.</dd><dt>Common mistake</dt><dd>Noindexing products by mistake.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-05"><h2>PLG-05: Sitemap settings match index settings</h2>
+<p><span class="tag p-high">High</span> Listed URLs should be indexable.</p>
+<dl><dt>Implement</dt><dd>Exclude noindex types.</dd><dt>Verify</dt><dd>Open the sitemap.</dd><dt>Expected result</dt><dd>Consistent lists.</dd><dt>Common mistake</dt><dd>Including builder templates.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-06"><h2>PLG-06: Social settings filled</h2>
+<p><span class="tag p-low">Low</span> Previews need a default image.</p>
+<dl><dt>Implement</dt><dd>Set the default sharing image.</dd><dt>Verify</dt><dd>Share a URL.</dd><dt>Expected result</dt><dd>A correct preview.</dd><dt>Common mistake</dt><dd>No default image.</dd></dl>
+<p class="muted"><a href="https://ogp.me/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-07"><h2>PLG-07: Schema settings chosen</h2>
+<p><span class="tag p-medium">Medium</span> Wrong entity type misdescribes you.</p>
+<dl><dt>Implement</dt><dd>Pick organisation or person.</dd><dt>Verify</dt><dd>Rich Results Test.</dd><dt>Expected result</dt><dd>Accurate entity.</dd><dt>Common mistake</dt><dd>Person on a company site.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/structured-data/organization" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-08"><h2>PLG-08: Breadcrumbs enabled once</h2>
+<p><span class="tag p-low">Low</span> Two trails confuse.</p>
+<dl><dt>Implement</dt><dd>Use theme or plugin output.</dd><dt>Verify</dt><dd>Open a page.</dd><dt>Expected result</dt><dd>One breadcrumb.</dd><dt>Common mistake</dt><dd>Both enabled.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/structured-data/breadcrumb" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-09"><h2>PLG-09: Redirect module used with care</h2>
+<p><span class="tag p-medium">Medium</span> Unreviewed rules pile up.</p>
+<dl><dt>Implement</dt><dd>Document redirects and remove chains.</dd><dt>Verify</dt><dd>Read the list.</dd><dt>Expected result</dt><dd>Short, current list.</dd><dt>Common mistake</dt><dd>Redirecting URLs that are live.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/301-redirects" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-10"><h2>PLG-10: Webmaster verification done once</h2>
+<p><span class="tag p-low">Low</span> Duplicate tags are unnecessary.</p>
+<dl><dt>Implement</dt><dd>Verify by DNS where possible.</dd><dt>Verify</dt><dd>View source.</dd><dt>Expected result</dt><dd>No conflicting tags.</dd><dt>Common mistake</dt><dd>Keeping former agency codes.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9008080" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-11"><h2>PLG-11: Unused modules disabled</h2>
+<p><span class="tag p-low">Low</span> Extra features add load and confusion.</p>
+<dl><dt>Implement</dt><dd>Turn off what you do not use.</dd><dt>Verify</dt><dd>Plugin modules.</dd><dt>Expected result</dt><dd>Only needed modules.</dd><dt>Common mistake</dt><dd>Enabling everything.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-12"><h2>PLG-12: Plugin migration verified</h2>
+<p><span class="tag p-high">High</span> Switching plugins can lose metadata.</p>
+<dl><dt>Implement</dt><dd>Import on staging and compare tags.</dd><dt>Verify</dt><dd>Compare source before and after.</dd><dt>Expected result</dt><dd>Titles and canonicals preserved.</dd><dt>Common mistake</dt><dd>Deleting the old plugin before checking.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/appearance/title-link" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-13"><h2>PLG-13: Content scores treated as hints</h2>
+<p><span class="tag p-low">Low</span> A green light is not a ranking measure.</p>
+<dl><dt>Implement</dt><dd>Write for readers first.</dd><dt>Verify</dt><dd>Read the page.</dd><dt>Expected result</dt><dd>Natural content.</dd><dt>Common mistake</dt><dd>Rewriting text to turn a score green.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/creating-helpful-content" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-14"><h2>PLG-14: Author and date archives configured</h2>
+<p><span class="tag p-low">Low</span> Plugin defaults may index thin archives.</p>
+<dl><dt>Implement</dt><dd>Set them deliberately.</dd><dt>Verify</dt><dd>Plugin settings.</dd><dt>Expected result</dt><dd>Intended behaviour.</dd><dt>Common mistake</dt><dd>Leaving date archives indexed.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PLG-15"><h2>PLG-15: RSS and llms style extras reviewed</h2>
+<p><span class="tag p-low">Low</span> Extra files should be intentional.</p>
+<dl><dt>Implement</dt><dd>Check added files and footers.</dd><dt>Verify</dt><dd>Open the feed.</dd><dt>Expected result</dt><dd>No unwanted additions.</dd><dt>Common mistake</dt><dd>Promotional text added to feeds.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

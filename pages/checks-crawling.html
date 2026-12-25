@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Crawling and indexing checklist for WordPress</title>
+<meta name="description" content="25 crawling and indexing checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-crawling.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crawling and indexing checklist for WordPress">
+<meta property="og:description" content="25 crawling and indexing checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-crawling.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Crawling and indexing</h1><p>25 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=crawling">Track these in the checklist</a></p>
+<section class="check" id="CRW-01"><h2>CRW-01: Search Console property verified</h2>
+<p><span class="tag p-critical">Critical</span> It is the direct source of indexing information.</p>
+<dl><dt>Implement</dt><dd>Verify a Domain property by DNS where possible.</dd><dt>Verify</dt><dd>Open the property and check ownership.</dd><dt>Expected result</dt><dd>Verified property with data.</dd><dt>Common mistake</dt><dd>Verifying only one protocol or hostname.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9008080" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-02"><h2>CRW-02: XML sitemap exists</h2>
+<p><span class="tag p-critical">Critical</span> It lists URLs you want discovered.</p>
+<dl><dt>Implement</dt><dd>Use the WordPress core sitemap or one SEO plugin sitemap.</dd><dt>Verify</dt><dd>Open the sitemap URL.</dd><dt>Expected result</dt><dd>Valid XML that loads.</dd><dt>Common mistake</dt><dd>Running two sitemap generators.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-03"><h2>CRW-03: Sitemap submitted in Search Console</h2>
+<p><span class="tag p-high">High</span> Submitting lets you see read errors.</p>
+<dl><dt>Implement</dt><dd>Add the sitemap URL in the Sitemaps report.</dd><dt>Verify</dt><dd>Check its status.</dd><dt>Expected result</dt><dd>Status Success.</dd><dt>Common mistake</dt><dd>Submitting an old sitemap address after changing plugins.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-04"><h2>CRW-04: Sitemap lists only canonical 200 URLs</h2>
+<p><span class="tag p-high">High</span> Redirects, errors and noindex URLs confuse reporting.</p>
+<dl><dt>Implement</dt><dd>Exclude them in the SEO plugin.</dd><dt>Verify</dt><dd>Test the listed URLs.</dd><dt>Expected result</dt><dd>Every URL returns 200 and is indexable.</dd><dt>Common mistake</dt><dd>Listing noindex tag archives.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-05"><h2>CRW-05: Sitemap within size limits</h2>
+<p><span class="tag p-low">Low</span> A file is limited to 50,000 URLs and 50 MB uncompressed.</p>
+<dl><dt>Implement</dt><dd>Split large sites with a sitemap index.</dd><dt>Verify</dt><dd>Count URLs per file.</dd><dt>Expected result</dt><dd>Each file within the limits.</dd><dt>Common mistake</dt><dd>One huge hand-built file.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-06"><h2>CRW-06: Lastmod reflects real changes</h2>
+<p><span class="tag p-low">Low</span> Accurate dates help scheduling recrawls.</p>
+<dl><dt>Implement</dt><dd>Let the plugin set lastmod from real edits.</dd><dt>Verify</dt><dd>Compare dates with edit history.</dd><dt>Expected result</dt><dd>Dates match meaningful updates.</dd><dt>Common mistake</dt><dd>Setting every lastmod to today.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-07"><h2>CRW-07: robots.txt returns 200 or 404</h2>
+<p><span class="tag p-critical">Critical</span> A 5xx on robots.txt can stop crawling.</p>
+<dl><dt>Implement</dt><dd>Make sure the file or virtual output loads.</dd><dt>Verify</dt><dd>Request /robots.txt.</dd><dt>Expected result</dt><dd>A 200 with text, or a 404.</dd><dt>Common mistake</dt><dd>A security plugin that blocks the file.</dd></dl>
+<p class="muted"><a href="https://www.rfc-editor.org/rfc/rfc9309" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-08"><h2>CRW-08: robots.txt does not block the whole site</h2>
+<p><span class="tag p-critical">Critical</span> Disallow / stops crawling everything.</p>
+<dl><dt>Implement</dt><dd>Remove the rule on the live site.</dd><dt>Verify</dt><dd>Read the file.</dd><dt>Expected result</dt><dd>No site-wide block for search engines.</dd><dt>Common mistake</dt><dd>Copying the staging file to live.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-09"><h2>CRW-09: wp-admin blocked but admin-ajax allowed</h2>
+<p><span class="tag p-low">Low</span> Front end features may call admin-ajax.</p>
+<dl><dt>Implement</dt><dd>Keep the WordPress default rules.</dd><dt>Verify</dt><dd>Read the file.</dd><dt>Expected result</dt><dd>Disallow /wp-admin/ with Allow /wp-admin/admin-ajax.php.</dd><dt>Common mistake</dt><dd>Removing the Allow line.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots/intro" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-10"><h2>CRW-10: Sitemap declared in robots.txt</h2>
+<p><span class="tag p-low">Low</span> It helps crawlers find the sitemap.</p>
+<dl><dt>Implement</dt><dd>Add a Sitemap line with the full URL.</dd><dt>Verify</dt><dd>Read the file.</dd><dt>Expected result</dt><dd>A working Sitemap line.</dd><dt>Common mistake</dt><dd>Using a relative path.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-11"><h2>CRW-11: robots.txt not used to deindex</h2>
+<p><span class="tag p-high">High</span> A blocked URL can still be indexed without content.</p>
+<dl><dt>Implement</dt><dd>Use noindex and allow crawling until it drops.</dd><dt>Verify</dt><dd>Check blocked URLs in the Pages report.</dd><dt>Expected result</dt><dd>Pages to remove are crawlable with noindex.</dd><dt>Common mistake</dt><dd>Blocking and noindexing the same URL.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-12"><h2>CRW-12: Important pages are indexable</h2>
+<p><span class="tag p-critical">Critical</span> A stray noindex removes a page.</p>
+<dl><dt>Implement</dt><dd>Check SEO plugin settings per post type and page.</dd><dt>Verify</dt><dd>URL Inspection on priority pages.</dd><dt>Expected result</dt><dd>Indexing allowed.</dd><dt>Common mistake</dt><dd>A bulk noindex applied to a post type.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-13"><h2>CRW-13: Low value pages carry noindex</h2>
+<p><span class="tag p-medium">Medium</span> Thank you and account pages do not belong in results.</p>
+<dl><dt>Implement</dt><dd>Set noindex on them.</dd><dt>Verify</dt><dd>View source.</dd><dt>Expected result</dt><dd>noindex present.</dd><dt>Common mistake</dt><dd>Also removing them from navigation users need.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/block-indexing" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-14"><h2>CRW-14: Pages report reviewed</h2>
+<p><span class="tag p-high">High</span> It shows why URLs are not indexed.</p>
+<dl><dt>Implement</dt><dd>Read each reason and fix the ones that matter.</dd><dt>Verify</dt><dd>Search Console, Pages.</dd><dt>Expected result</dt><dd>No unexplained exclusions for priority URLs.</dd><dt>Common mistake</dt><dd>Trying to index every URL.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/7440203" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-15"><h2>CRW-15: Soft 404s resolved</h2>
+<p><span class="tag p-medium">Medium</span> Thin or empty pages can be treated as missing.</p>
+<dl><dt>Implement</dt><dd>Add content, redirect, or return 404.</dd><dt>Verify</dt><dd>Pages report, Soft 404.</dd><dt>Expected result</dt><dd>No soft 404 entries for real pages.</dd><dt>Common mistake</dt><dd>Leaving empty categories live.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-16"><h2>CRW-16: Parameter URLs controlled</h2>
+<p><span class="tag p-medium">Medium</span> Sorting and filtering create near duplicates.</p>
+<dl><dt>Implement</dt><dd>Canonicalise or block crawl traps deliberately.</dd><dt>Verify</dt><dd>Look for parameter URLs in Crawl stats.</dd><dt>Expected result</dt><dd>Crawling focuses on main URLs.</dd><dt>Common mistake</dt><dd>Linking to every filter combination.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/crawling/docs/faceted-navigation" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-17"><h2>CRW-17: Server logs or crawl stats checked</h2>
+<p><span class="tag p-low">Low</span> They show what crawlers really request.</p>
+<dl><dt>Implement</dt><dd>Review monthly on larger sites.</dd><dt>Verify</dt><dd>Search Console, Settings, Crawl stats.</dd><dt>Expected result</dt><dd>No unusual spikes of errors.</dd><dt>Common mistake</dt><dd>Assuming every bot claiming to be Google is Google.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/crawling/docs/crawlers-fetchers/overview-google-crawlers" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-18"><h2>CRW-18: Removed content returns 404 or 410</h2>
+<p><span class="tag p-medium">Medium</span> Clear status codes let old URLs drop.</p>
+<dl><dt>Implement</dt><dd>Redirect only when a close replacement exists.</dd><dt>Verify</dt><dd>Request deleted URLs.</dd><dt>Expected result</dt><dd>404 or 410, or a relevant 301.</dd><dt>Common mistake</dt><dd>Redirecting deleted products to unrelated pages.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-19"><h2>CRW-19: Urgent removals handled properly</h2>
+<p><span class="tag p-low">Low</span> The removal tool hides URLs only temporarily.</p>
+<dl><dt>Implement</dt><dd>Use it with a permanent noindex or 404.</dd><dt>Verify</dt><dd>Removals report.</dd><dt>Expected result</dt><dd>Permanent fix in place.</dd><dt>Common mistake</dt><dd>Treating the tool as permanent deletion.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9689846" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-20"><h2>CRW-20: Snippet directives are intentional</h2>
+<p><span class="tag p-low">Low</span> nosnippet or max-snippet limits previews.</p>
+<dl><dt>Implement</dt><dd>Review robots meta values.</dd><dt>Verify</dt><dd>View source.</dd><dt>Expected result</dt><dd>Only the restrictions you meant.</dd><dt>Common mistake</dt><dd>A plugin default that limits snippets.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-21"><h2>CRW-21: X-Robots-Tag headers reviewed</h2>
+<p><span class="tag p-medium">Medium</span> Headers can noindex pages or files invisibly.</p>
+<dl><dt>Implement</dt><dd>Check server and CDN rules.</dd><dt>Verify</dt><dd>Read response headers.</dd><dt>Expected result</dt><dd>No unintended noindex header.</dd><dt>Common mistake</dt><dd>A CDN rule copied from staging.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-22"><h2>CRW-22: JavaScript links resolve to real URLs</h2>
+<p><span class="tag p-medium">Medium</span> Fragment only routing is not crawled.</p>
+<dl><dt>Implement</dt><dd>Use normal URLs for views that should be indexed.</dd><dt>Verify</dt><dd>Inspect theme filters and tabs.</dd><dt>Expected result</dt><dd>Indexable views have their own URL.</dd><dt>Common mistake</dt><dd>Using # fragments for product categories.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-23"><h2>CRW-23: Comment pagination controlled</h2>
+<p><span class="tag p-low">Low</span> Many comment pages can dilute a post.</p>
+<dl><dt>Implement</dt><dd>Limit or disable comment pagination.</dd><dt>Verify</dt><dd>Settings, Discussion.</dd><dt>Expected result</dt><dd>No thin comment page variants.</dd><dt>Common mistake</dt><dd>Indexing hundreds of comment pages.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/settings-discussion-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-24"><h2>CRW-24: Spam comment links handled</h2>
+<p><span class="tag p-medium">Medium</span> Spam links harm visitors and trust.</p>
+<dl><dt>Implement</dt><dd>Moderate comments and keep nofollow on user links.</dd><dt>Verify</dt><dd>Read recent comments.</dd><dt>Expected result</dt><dd>No spam published.</dd><dt>Common mistake</dt><dd>Auto-approving all comments.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="CRW-25"><h2>CRW-25: New content gets discovered quickly</h2>
+<p><span class="tag p-low">Low</span> Fresh pages need internal links.</p>
+<dl><dt>Implement</dt><dd>Link new posts from hubs and recent lists.</dd><dt>Verify</dt><dd>URL Inspection a few days after publishing.</dd><dt>Expected result</dt><dd>The page is known to Google.</dd><dt>Common mistake</dt><dd>Requesting indexing instead of linking.</dd></dl>
+<p class="muted"><a href="https://developers.google.com/search/docs/crawling-indexing/links-crawlable" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>

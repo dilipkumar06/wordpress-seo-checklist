@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Performance and Core Web Vitals checklist for WordPress</title>
+<meta name="description" content="25 performance and core web vitals checks for WordPress with steps, verification and official references.">
+<link rel="canonical" href="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-performance.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Performance and Core Web Vitals checklist for WordPress">
+<meta property="og:description" content="25 performance and core web vitals checks for WordPress with steps, verification and official references.">
+<meta property="og:url" content="https://dilipkumar06.github.io/wordpress-seo-checklist/pages/checks-performance.html">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/app.css">
+<script src="../assets/js/theme.js"></script>
+<script type="module" src="../assets/js/common.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<a class="logo" href="../"><img src="../assets/icons/favicon.svg" alt="" width="20" height="20"> WordPress SEO Toolkit</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../pages/projects.html">Projects</a></li><li><a href="../pages/checklist.html">Checklist</a></li><li><a href="../pages/analyzer.html">Page analyzer</a></li><li><a href="../pages/sitemap.html">Sitemap</a></li><li><a href="../pages/robots.html">Robots.txt</a></li><li><a href="../pages/reports.html">Reports</a></li><li><a href="../pages/docs.html">Guides</a></li><li class="hire"><a href="../pages/services.html" data-cta="header">Hire an SEO Expert</a></li></ul></nav>
+<button id="theme" type="button">Theme</button>
+</header>
+<main id="main">
+<div id="status" role="status" aria-live="polite"></div>
+<noscript><p class="notice">The interactive tools need JavaScript. The checklist guides are readable without it.</p></noscript>
+<h1>Performance and Core Web Vitals</h1><p>25 checks. Each explains what to do and how to confirm it.</p>
+<p><a class="button" href="checklist.html?category=performance">Track these in the checklist</a></p>
+<section class="check" id="PERF-01"><h2>PERF-01: LCP within 2.5 seconds</h2>
+<p><span class="tag p-critical">Critical</span> It measures when main content appears.</p>
+<dl><dt>Implement</dt><dd>Find the LCP element and speed its path.</dd><dt>Verify</dt><dd>Field data in Search Console or PageSpeed Insights.</dd><dt>Expected result</dt><dd>75th percentile at or under 2.5 s.</dd><dt>Common mistake</dt><dd>Judging by one lab run.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-02"><h2>PERF-02: INP within 200 milliseconds</h2>
+<p><span class="tag p-critical">Critical</span> It measures response to input.</p>
+<dl><dt>Implement</dt><dd>Reduce long tasks and third party scripts.</dd><dt>Verify</dt><dd>Field data.</dd><dt>Expected result</dt><dd>75th percentile at or under 200 ms.</dd><dt>Common mistake</dt><dd>Using Total Blocking Time as INP.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-inp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-03"><h2>PERF-03: CLS within 0.1</h2>
+<p><span class="tag p-critical">Critical</span> Shifting layouts cause mistakes.</p>
+<dl><dt>Implement</dt><dd>Reserve space for images, ads and banners.</dd><dt>Verify</dt><dd>Field data.</dd><dt>Expected result</dt><dd>75th percentile at or under 0.1.</dd><dt>Common mistake</dt><dd>Testing only the first screen.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-cls" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-04"><h2>PERF-04: Core Web Vitals report reviewed</h2>
+<p><span class="tag p-high">High</span> It groups problem URLs from real users.</p>
+<dl><dt>Implement</dt><dd>Fix poor groups first.</dd><dt>Verify</dt><dd>Search Console.</dd><dt>Expected result</dt><dd>No Poor URL groups.</dd><dt>Common mistake</dt><dd>Expecting instant change in a 28 day window.</dd></dl>
+<p class="muted"><a href="https://support.google.com/webmasters/answer/9205520" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-05"><h2>PERF-05: Page caching enabled</h2>
+<p><span class="tag p-high">High</span> Cached HTML is far faster than PHP rendering.</p>
+<dl><dt>Implement</dt><dd>Use host or plugin page caching.</dd><dt>Verify</dt><dd>Check cache headers.</dd><dt>Expected result</dt><dd>Repeat requests are served from cache.</dd><dt>Common mistake</dt><dd>Caching logged in or cart pages.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-06"><h2>PERF-06: Browser caching for static files</h2>
+<p><span class="tag p-medium">Medium</span> Returning visitors reuse files.</p>
+<dl><dt>Implement</dt><dd>Set long cache lifetimes for versioned assets.</dd><dt>Verify</dt><dd>Response headers.</dd><dt>Expected result</dt><dd>Long max-age on assets.</dd><dt>Common mistake</dt><dd>No versioning, causing stale files.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-07"><h2>PERF-07: Compression enabled</h2>
+<p><span class="tag p-medium">Medium</span> Text files transfer smaller.</p>
+<dl><dt>Implement</dt><dd>Enable Brotli or gzip.</dd><dt>Verify</dt><dd>content-encoding header.</dd><dt>Expected result</dt><dd>HTML, CSS and JS compressed.</dd><dt>Common mistake</dt><dd>Compressing images again.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-ttfb" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-08"><h2>PERF-08: CDN used where visitors are far</h2>
+<p><span class="tag p-low">Low</span> Distance adds delay.</p>
+<dl><dt>Implement</dt><dd>Add a CDN if the audience is wide.</dd><dt>Verify</dt><dd>Test from another region.</dd><dt>Expected result</dt><dd>Lower latency.</dd><dt>Common mistake</dt><dd>Adding a CDN and two more cache layers.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-ttfb" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-09"><h2>PERF-09: Images sized for display</h2>
+<p><span class="tag p-high">High</span> Oversized images waste data.</p>
+<dl><dt>Implement</dt><dd>Upload sensible sizes and keep srcset.</dd><dt>Verify</dt><dd>Compare natural and rendered size.</dd><dt>Expected result</dt><dd>No large oversizing.</dd><dt>Common mistake</dt><dd>Uploading camera originals.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-10"><h2>PERF-10: Modern image formats</h2>
+<p><span class="tag p-medium">Medium</span> WebP or AVIF are smaller.</p>
+<dl><dt>Implement</dt><dd>Convert on upload.</dd><dt>Verify</dt><dd>Check image types.</dd><dt>Expected result</dt><dd>Modern formats served.</dd><dt>Common mistake</dt><dd>Converting logos badly.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-11"><h2>PERF-11: LCP image not lazy loaded</h2>
+<p><span class="tag p-high">High</span> Lazy loading delays the main image.</p>
+<dl><dt>Implement</dt><dd>Exclude it and give it high priority.</dd><dt>Verify</dt><dd>Inspect its attributes.</dd><dt>Expected result</dt><dd>No loading=&quot;lazy&quot; on LCP image.</dd><dt>Common mistake</dt><dd>A plugin that lazy loads everything.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-12"><h2>PERF-12: Below the fold images lazy loaded</h2>
+<p><span class="tag p-low">Low</span> It saves initial bandwidth.</p>
+<dl><dt>Implement</dt><dd>Keep WordPress native lazy loading.</dd><dt>Verify</dt><dd>Inspect images.</dd><dt>Expected result</dt><dd>Offscreen images deferred.</dd><dt>Common mistake</dt><dd>Two lazy load scripts.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-13"><h2>PERF-13: Image dimensions set</h2>
+<p><span class="tag p-high">High</span> Missing sizes cause shifts.</p>
+<dl><dt>Implement</dt><dd>Keep width and height attributes.</dd><dt>Verify</dt><dd>Inspect images.</dd><dt>Expected result</dt><dd>Space is reserved.</dd><dt>Common mistake</dt><dd>CSS that overrides ratio.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-cls" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-14"><h2>PERF-14: Fonts limited and swapped</h2>
+<p><span class="tag p-medium">Medium</span> Many font files delay text.</p>
+<dl><dt>Implement</dt><dd>Use few weights and font-display swap.</dd><dt>Verify</dt><dd>Network panel.</dd><dt>Expected result</dt><dd>Text visible quickly.</dd><dt>Common mistake</dt><dd>Loading whole icon fonts for two icons.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-cls" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-15"><h2>PERF-15: Unused CSS and JavaScript reduced</h2>
+<p><span class="tag p-medium">Medium</span> Plugins load assets everywhere.</p>
+<dl><dt>Implement</dt><dd>Load them only where needed, test carefully.</dd><dt>Verify</dt><dd>Coverage tool.</dd><dt>Expected result</dt><dd>Less unused code.</dd><dt>Common mistake</dt><dd>Removing files that break checkout.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-16"><h2>PERF-16: Render blocking resources reduced</h2>
+<p><span class="tag p-medium">Medium</span> They delay first paint.</p>
+<dl><dt>Implement</dt><dd>Defer scripts and inline small critical CSS.</dd><dt>Verify</dt><dd>PageSpeed Insights.</dd><dt>Expected result</dt><dd>Fewer blocking files.</dd><dt>Common mistake</dt><dd>Deferring jQuery that inline code needs.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-17"><h2>PERF-17: Third party scripts audited</h2>
+<p><span class="tag p-high">High</span> Tags and widgets block the main thread.</p>
+<dl><dt>Implement</dt><dd>Remove what you do not use.</dd><dt>Verify</dt><dd>Network panel by domain.</dd><dt>Expected result</dt><dd>Each script has a reason.</dd><dt>Common mistake</dt><dd>Keeping old tracking tags.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-inp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-18"><h2>PERF-18: Sliders and autoplay reduced</h2>
+<p><span class="tag p-low">Low</span> They add weight and movement.</p>
+<dl><dt>Implement</dt><dd>Prefer a static hero.</dd><dt>Verify</dt><dd>Review the home page.</dd><dt>Expected result</dt><dd>Main content is stable.</dd><dt>Common mistake</dt><dd>A multi slide hero above the fold.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/optimize-lcp" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-19"><h2>PERF-19: Database tidied</h2>
+<p><span class="tag p-low">Low</span> Very large option and revision tables slow queries.</p>
+<dl><dt>Implement</dt><dd>Back up, then clean revisions and expired transients.</dd><dt>Verify</dt><dd>Database size over time.</dd><dt>Expected result</dt><dd>No uncontrolled growth.</dd><dt>Common mistake</dt><dd>Running cleanup with no backup.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-20"><h2>PERF-20: Object cache on dynamic sites</h2>
+<p><span class="tag p-low">Low</span> Shops benefit from fewer queries.</p>
+<dl><dt>Implement</dt><dd>Enable Redis or Memcached if the host offers it.</dd><dt>Verify</dt><dd>Site Health.</dd><dt>Expected result</dt><dd>Persistent object cache active.</dd><dt>Common mistake</dt><dd>Enabling it without flushing after changes.</dd></dl>
+<p class="muted"><a href="https://wordpress.org/documentation/article/site-health-screen/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-21"><h2>PERF-21: Heartbeat and admin load reasonable</h2>
+<p><span class="tag p-low">Low</span> Heavy admin requests strain small hosts.</p>
+<dl><dt>Implement</dt><dd>Limit unnecessary frequent requests.</dd><dt>Verify</dt><dd>Server logs.</dd><dt>Expected result</dt><dd>No excessive admin-ajax load.</dd><dt>Common mistake</dt><dd>Disabling features editors need.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-22"><h2>PERF-22: Test product, post and landing templates</h2>
+<p><span class="tag p-medium">Medium</span> Each template performs differently.</p>
+<dl><dt>Implement</dt><dd>Measure one of each.</dd><dt>Verify</dt><dd>PageSpeed Insights.</dd><dt>Expected result</dt><dd>Results per template.</dd><dt>Common mistake</dt><dd>Testing only the home page.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/vitals" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-23"><h2>PERF-23: Mobile results prioritised</h2>
+<p><span class="tag p-medium">Medium</span> Phones are slower.</p>
+<dl><dt>Implement</dt><dd>Fix mobile findings first.</dd><dt>Verify</dt><dd>Mobile tab.</dd><dt>Expected result</dt><dd>Mobile meets targets.</dd><dt>Common mistake</dt><dd>Celebrating desktop scores.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/vitals" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-24"><h2>PERF-24: Performance changes tested before launch</h2>
+<p><span class="tag p-high">High</span> Optimisation settings can break pages.</p>
+<dl><dt>Implement</dt><dd>Change one setting at a time on staging.</dd><dt>Verify</dt><dd>Click through forms and checkout.</dd><dt>Expected result</dt><dd>Nothing broken.</dd><dt>Common mistake</dt><dd>Turning on every option at once.</dd></dl>
+<p class="muted"><a href="https://developer.wordpress.org/advanced-administration/performance/optimization/" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+<section class="check" id="PERF-25"><h2>PERF-25: Performance rechecked after updates</h2>
+<p><span class="tag p-low">Low</span> Updates can regress speed.</p>
+<dl><dt>Implement</dt><dd>Keep a baseline.</dd><dt>Verify</dt><dd>Compare results.</dd><dt>Expected result</dt><dd>No unnoticed regression.</dd><dt>Common mistake</dt><dd>No record of earlier numbers.</dd></dl>
+<p class="muted"><a href="https://web.dev/articles/vitals" rel="noopener">Reference</a> · Reviewed 2026-12-25</p></section>
+</main>
+<footer>
+<p><strong>WordPress SEO Toolkit</strong>, part of Dilip Kumar SEO Tools. Free checklist and analyzers for WordPress and WooCommerce sites. Developed and maintained by <a href="../pages/about.html#author">Dilip Kumar</a>.</p>
+<nav aria-label="Toolkit"><ul>
+<li><a href="../#more-tools">Free SEO tools</a></li>
+<li><a href="../pages/docs.html">Documentation</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist" rel="noopener">GitHub repository</a></li>
+<li><a href="../pages/services.html" data-cta="footer">Professional services</a></li>
+<li><a href="https://www.linkedin.com/in/dilipkumar06/" rel="noopener" data-cta="linkedin">LinkedIn</a></li>
+<li><a href="../pages/privacy.html">Privacy policy</a></li>
+<li><a href="https://github.com/dilipkumar06/wordpress-seo-checklist/blob/main/LICENSE" rel="noopener">MIT License</a></li>
+</ul></nav>
+<nav aria-label="Footer"><ul><li><a href="../pages/faq.html">FAQ</a></li><li><a href="../pages/changelog.html">Changelog</a></li><li><a href="../pages/about.html">About</a></li><li><a href="../pages/enquiry.html">Contact</a></li></ul></nav>
+<p>Free and open source under the MIT licence. Not affiliated with WordPress, WooCommerce or Google.</p>
+</footer>
+</body>
+</html>
