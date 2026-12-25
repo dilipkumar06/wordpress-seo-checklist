@@ -2,7 +2,7 @@
 
 The order I follow to set up SEO on a WordPress site. Back up first.
 
-Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/).
+Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/).
 
 ## 1. Before you start
 - [ ] Back up files and database
@@ -45,4 +45,4 @@ Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dil
 
 **Free:** stuck using this checklist? [Open an issue](https://github.com/dilipkumar06/wordpress-seo-checklist/issues) and describe what happened. I'll help you there.
 
-**Done for you:** Running WordPress? I can handle the SEO setup and speed work. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/) with your website address, and I'll suggest a package and quote.
+**Done for you:** Running WordPress? I can handle the SEO setup and speed work. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) with your website address, and I'll suggest a package and quote.
