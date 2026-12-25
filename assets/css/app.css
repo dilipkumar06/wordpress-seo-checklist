@@ -106,3 +106,5 @@ section.check { scroll-margin-top:12px; } section.check h2 { font-size:1.02rem; 
 td { overflow-wrap:anywhere; } td .badge { overflow-wrap:normal; }
 @media (min-width: 761px) and (max-width: 1100px) { header > nav { order:3; flex-basis:100%; } }
 progress { max-width:45vw; vertical-align:middle; }
+#list { min-height:100vh; }
+section .check { content-visibility:auto; contain-intrinsic-size:auto 110px; }

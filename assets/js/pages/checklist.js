@@ -19,6 +19,22 @@ function summary() {
 const labelled = (text, control) => el('label', {}, text, control);
 const options = (list, value) => list.map(([v, l]) => el('option', { value: v, selected: v === value }, l));
 
+// The form is built the first time a card is opened, which keeps the page light.
+function more(c, it, done) {
+  const details = el('details', {}, el('summary', {}, 'How to do it and record evidence'));
+  details.addEventListener('toggle', () => {
+    const now = itemOf(current(), c.id);
+    details.append(
+      el('dl', {}, [['Implement', c.implement], ['Verify', c.verify], ['Expected result', c.expected], ['Common mistake', c.mistake]].flatMap(([t, d]) => [el('dt', {}, t), el('dd', {}, d)])),
+      el('p', {}, el('a', { href: c.reference, rel: 'noopener' }, 'Reference'), ` · Reviewed ${c.reviewed}`),
+      el('div', { className: 'row' }, labelled('Your priority', el('select', { onchange: (e) => { update(c.id, { priority: e.target.value }); render(); } }, options([['', `Default (${c.priority})`], ...PRIORITIES.map((p) => [p, p])], now.priority))),
+        labelled('Target date', el('input', { type: 'date', value: now.target, onchange: (e) => update(c.id, { target: e.target.value }) })), labelled('Completed on', done)),
+      labelled('Evidence (URL, screenshot name, result)', el('textarea', { rows: 2, maxLength: 2000, value: now.evidence, onchange: (e) => update(c.id, { evidence: e.target.value }) })),
+      labelled('Implementation notes', el('textarea', { rows: 2, maxLength: 2000, value: now.note, onchange: (e) => update(c.id, { note: e.target.value }) })));
+  }, { once: true });
+  return details;
+}
+
 function card(c) {
   const it = itemOf(current(), c.id);
   const done = el('input', { type: 'date', value: it.done, onchange: (e) => update(c.id, { done: e.target.value }) });
@@ -35,13 +51,7 @@ function card(c) {
   box.append(
     el('div', { className: 'check-head' }, el('h3', {}, `${c.id} ${c.title}`), el('span', { className: `tag p-${priority.toLowerCase()}` }, priority), status),
     el('p', {}, c.description),
-    el('details', {}, el('summary', {}, 'How to do it and record evidence'),
-      el('dl', {}, [['Implement', c.implement], ['Verify', c.verify], ['Expected result', c.expected], ['Common mistake', c.mistake]].flatMap(([t, d]) => [el('dt', {}, t), el('dd', {}, d)])),
-      el('p', {}, el('a', { href: c.reference, rel: 'noopener' }, 'Reference'), ` · Reviewed ${c.reviewed}`),
-      el('div', { className: 'row' }, labelled('Your priority', el('select', { onchange: (e) => { update(c.id, { priority: e.target.value }); render(); } }, options([['', `Default (${c.priority})`], ...PRIORITIES.map((p) => [p, p])], it.priority))),
-        labelled('Target date', el('input', { type: 'date', value: it.target, onchange: (e) => update(c.id, { target: e.target.value }) })), labelled('Completed on', done)),
-      labelled('Evidence (URL, screenshot name, result)', el('textarea', { rows: 2, maxLength: 2000, value: it.evidence, onchange: (e) => update(c.id, { evidence: e.target.value }) })),
-      labelled('Implementation notes', el('textarea', { rows: 2, maxLength: 2000, value: it.note, onchange: (e) => update(c.id, { note: e.target.value }) }))));
+    more(c, it, done));
   return box;
 }
 
