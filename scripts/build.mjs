@@ -211,7 +211,7 @@ page('pages/docs.html', {
 page('pages/faq.html', { title: 'WordPress SEO Toolkit FAQ', description: 'Questions about data, accuracy and rankings.',
   body: `<h1>FAQ</h1>${[['Is it free?', 'Yes. There is no account and nothing is held back.'], ['Will finishing the checklist improve rankings?', 'It can remove problems, but nobody can guarantee rankings, indexing or rich results.'], ['Where is my data?', 'In your browser only, unless you export it.'], ['Can it audit my site from a URL?', 'No. A static site cannot read other websites. Paste or upload the source instead.'], ['Do I need WooCommerce?', 'No. WooCommerce checks are counted only when you tick it for a project.']].map(([q, a]) => `<h2>${q}</h2><p>${a}</p>`).join('')}` });
 page('pages/changelog.html', { title: 'Changelog: WordPress SEO Toolkit', description: 'Release history of the WordPress SEO Toolkit.',
-  body: `<h1>Changelog</h1><h2>1.0.0 (unreleased)</h2>${ul([`${checks.length} checks in ${CATEGORIES.length} categories.`, 'Projects, checklist, page, sitemap and robots.txt analyzers, and reports.', 'Plugin and migration guides.'])}` });
+  body: `<h1>Changelog</h1><h2>1.0.0</h2>${ul([`${checks.length} checks in ${CATEGORIES.length} categories.`, 'Projects, checklist, page, sitemap and robots.txt analyzers, and reports.', 'Plugin and migration guides.'])}` });
 page('pages/about.html', {
   title: 'About the WordPress SEO Toolkit', description: 'Who the toolkit is for and who maintains it.', jsonld: { '@context': 'https://schema.org', ...brand.person },
   body: `<h1>About</h1><p>A free toolkit for site owners, SEO professionals and developers working on WordPress and WooCommerce. It began as a short setup checklist.</p>

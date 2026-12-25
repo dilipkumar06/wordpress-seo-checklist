@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (unreleased)
+## 1.0.0
 
 - Turned the short checklist into a toolkit with 250 checks in 13 categories.
 - Projects, interactive checklist, page, sitemap and robots.txt analyzers, and reports.

@@ -2,6 +2,8 @@
 
 A free WordPress and WooCommerce SEO checklist that runs in your browser, part of **Dilip Kumar SEO Tools**: free, open-source tools for better website performance and search visibility.
 
+**[Open the live app](https://dilipkumar06.github.io/wordpress-seo-checklist/)**
+
 No account, no backend and no runtime dependencies.
 
 ![Home page](assets/images/screenshot-home.jpg)
@@ -36,7 +38,7 @@ Then open http://localhost:4175/wordpress-seo-checklist/.
 
 ## Deploy
 
-In the repository, set Settings > Pages > Source to **GitHub Actions**. A push to `main` then builds and publishes the site. For another domain, build with `SITE_URL=https://example.com/ npm run build`.
+The live site uses GitHub Pages. In a fork, set Settings > Pages > Source to **GitHub Actions**. A push to `main` then builds and publishes the site. For another domain, build with `SITE_URL=https://example.com/ npm run build`.
 
 ## Limitations
 

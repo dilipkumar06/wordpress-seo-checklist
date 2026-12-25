@@ -13,7 +13,7 @@ form.elements.credit.checked = state().brand.credit;
 function make() {
   const project = state().projects.find((p) => p.id === form.elements.project.value);
   const built = report.build({ checks, project, brand: { name: form.elements.brand.value.trim(), note: form.elements.note.value.trim() } });
-  return { ...built, credit: form.elements.credit.checked ? { text: CREDIT, url: 'https://github.com/dilipkumar06/wordpress-seo-checklist' } : null };
+  return { ...built, credit: form.elements.credit.checked ? { text: CREDIT, url: 'https://dilipkumar06.github.io/wordpress-seo-checklist/pages/services.html' } : null };
 }
 // bodyHTML escapes every value it receives.
 const preview = () => { $('#preview').innerHTML = report.bodyHTML(make()).replace('<h1>', '<h2>').replace('</h1>', '</h2>'); };
