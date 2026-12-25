@@ -41,8 +41,15 @@ Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dil
 - [ ] Fix broken links
 - [ ] Test that a backup can be restored
 
-## Need help?
+## Author and services
 
-**Free:** stuck using this checklist? [Open an issue](https://github.com/dilipkumar06/wordpress-seo-checklist/issues) and describe what happened. I'll help you there.
+**Dilip Kumar**, SEO & Website Optimization Specialist, 6+ years in SEO. [LinkedIn](https://www.linkedin.com/in/dilipkumar06/) · [GitHub](https://github.com/dilipkumar06/)
 
-**Done for you:** Running WordPress? I can handle the SEO setup and speed work. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) with your website address, and I'll suggest a package and quote.
+Need help resolving WordPress SEO issues? I take on technical SEO and WordPress optimization work. Services include technical and on-page SEO, WordPress, WooCommerce and e-commerce SEO, Core Web Vitals and speed optimization, structured data, SEO audits, crawling and indexing, website migration, local SEO, consulting and ongoing maintenance.
+
+[Discuss your project on LinkedIn](https://www.linkedin.com/in/dilipkumar06/). Stuck using this checklist? [Open an issue](https://github.com/dilipkumar06/wordpress-seo-checklist/issues); that is free.
+
+## Related open-source projects
+
+- [Core Web Vitals Toolkit](https://github.com/dilipkumar06/core-web-vitals-checklist) ([live app](https://dilipkumar06.github.io/core-web-vitals-checklist/))
+- [Schema Markup Toolkit](https://github.com/dilipkumar06/schema-markup-templates) ([live app](https://dilipkumar06.github.io/schema-markup-templates/))
